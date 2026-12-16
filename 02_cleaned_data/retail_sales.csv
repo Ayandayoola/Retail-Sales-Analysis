@@ -1,0 +1,974 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Gender,Region,City,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Payment_Method,Sales_Rep,Total_Sales
+ORD00992,2/17/2024,C077,Tola Nwosu,Male,East,Aba,Groceries,Cooking Oil 3L,1,14,20%,Card,Tunde Adeyemi,11.2
+ORD00024,3/28/2024,C002,Halima Okafor,Male,North,Kaduna,Beauty,Perfume,1,65,15%,Mobile Money,Sola Ade,55.25
+ORD00658,10/6/2024,C041,Queen Lawal,Female,South,Port Harcourt,Groceries,Rice 5kg,1,12,0%,Cash,Amina Bello,12
+ORD00849,11/17/2024,C052,Nneka Obi,Female,North,Kano,Clothing,Hoodie,1,40,0%,Card,Sola Ade,40
+ORD00566,12/12/2024,C064,Bayo Lawal,Male,East,Aba,Electronics,Smart Watch,1,150,0%,Unknown,Ifeanyi Obi,150
+ORD00415,12/19/2025,C071,Ife Obi,Female,East,Enugu,Home & Kitchen,Bedsheet Set,1,48,0%,Transfer,Ngozi Eze,48
+ORD00103,8/13/2024,C086,Emeka Nwosu,Male,East,Enugu,Home & Kitchen,Blender,2,55,10%,Cash,Chidi Okafor,99
+ORD00419,8/28/2024,C120,Funke Nwosu,Female,North,Kano,Groceries,Pasta Pack,2,3,0%,Transfer,Sola Ade,6
+ORD00839,8/29/2024,C043,Lola Ibrahim,Female,North,Kano,Beauty,Lipstick,2,14,0%,Cash,Chidi Okafor,28
+ORD00461,11/24/2024,C006,Ola Lawal,Female,North,Kano,Home & Kitchen,Air Fryer,2,90,0%,Cash,Ifeanyi Obi,180
+ORD00602,8/19/2025,C090,Dayo Balogun,Female,South,Lagos,Electronics,Headphones,2,85,0%,Cash,Tunde Adeyemi,170
+ORD00744,2/15/2024,C115,Gbenga Okafor,Male,North,Kano,Electronics,Headphones,3,85,5%,Mobile Money,Sola Ade,242.25
+ORD00031,4/15/2024,C038,Seun Bello,Male,West,Abeokuta,Clothing,Sneakers,3,70,10%,Mobile Money,Ngozi Eze,189
+ORD00198,4/19/2024,C039,Chika Nwosu,Male,South,Port Harcourt,Beauty,Body Lotion,3,12,0%,Mobile Money,Chidi Okafor,36
+ORD00662,2/5/2025,C007,Funke Obi,Female,East,Aba,Electronics,Headphones,3,85,15%,Transfer,Tunde Adeyemi,216.75
+ORD00081,4/10/2025,C036,Peter Adeyemi,Male,East,Enugu,Clothing,T-Shirt,3,15,15%,Cash,Amina Bello,38.25
+ORD00398,7/13/2024,C005,Rita Eze,Female,South,Lagos,Beauty,Body Lotion,5,12,15%,Mobile Money,Ifeanyi Obi,51
+ORD00395,12/10/2024,C014,Halima Musa,Male,South,Port Harcourt,Groceries,Rice 5kg,5,12,15%,Transfer,Tunde Adeyemi,51
+ORD00038,12/4/2025,C037,Jide Eze,Male,South,Lagos,Groceries,Rice 5kg,5,12,0%,Mobile Money,Amina Bello,60
+ORD00620,1/24/2025,C052,Nneka Obi,Unknown,North,Kano,Electronics,Smart Watch,9,150,5%,Cash,Ngozi Eze,1282.5
+ORD00790,5/6/2025,C105,Nneka Bello,Female,East,Aba,Clothing,T-Shirt,9,15,0%,Card,Ngozi Eze,135
+ORD00090,6/1/2025,C068,Musa Bello,Male,North,Kano,Home & Kitchen,Bedsheet Set,9,48,0%,Card,Ngozi Eze,432
+ORD00338,1/13/2024,C014,Unknown,Male,South,Lagos,Clothing,T-Shirt,1,15,20%,Card,Chidi Okafor,12
+ORD00480,1/20/2024,C094,Musa Adeyemi,Female,South,Port Harcourt,Electronics,Wireless Mouse,1,25,20%,Card,Amina Bello,20
+ORD00779,1/28/2024,C072,Ola Balogun,Male,North,Kaduna,Groceries,Cooking Oil 3L,1,14,0%,Transfer,Ifeanyi Obi,14
+ORD00794,2/3/2024,C006,Ola Lawal,Female,North,Kano,Clothing,T-Shirt,1,15,5%,Transfer,Amina Bello,14.25
+ORD00987,2/14/2024,C081,Gbenga Musa,Female,East,Enugu,Beauty,Shampoo,1,9,0%,Transfer,Chidi Okafor,9
+ORD00321,2/15/2024,C095,Gbenga Ibrahim,Female,East,Enugu,Beauty,Face Cream,1,22,0%,Mobile Money,Tunde Adeyemi,22
+ORD00904,2/18/2024,C031,Unknown,Female,West,Abeokuta,Clothing,Jacket,1,95,0%,Transfer,Ifeanyi Obi,95
+ORD00174,2/19/2024,C028,Nneka Lawal,Male,West,Abeokuta,Beauty,Shampoo,1,9,0%,Mobile Money,Tunde Adeyemi,9
+ORD00589,3/21/2024,C104,Nneka Adeyemi,Male,East,Aba,Beauty,Lipstick,1,14,20%,Cash,Ngozi Eze,11.2
+ORD00329,4/5/2024,C008,Emeka Eze,Female,North,Kaduna,Clothing,Hoodie,1,40,0%,Transfer,Ngozi Eze,40
+ORD00881,4/5/2024,C024,Emeka Eze,Female,West,Abeokuta,Groceries,Coffee 500g,1,11,10%,Mobile Money,Ifeanyi Obi,9.9
+ORD00604,4/20/2024,C085,Rita Adeyemi,Male,North,Kaduna,Home & Kitchen,Cutlery Set,1,30,0%,Card,Ngozi Eze,30
+ORD00599,4/25/2024,C048,Queen Eze,Male,West,Ibadan,Clothing,T-Shirt,1,15,0%,Transfer,Amina Bello,15
+ORD00889,4/29/2024,C003,Seun Obi,Male,North,Kaduna,Electronics,Headphones,1,85,0%,Mobile Money,Ifeanyi Obi,85
+ORD00855,4/30/2024,C048,Queen Eze,Female,West,Abeokuta,Clothing,Jacket,1,95,15%,Mobile Money,Unknown,80.75
+ORD00018,5/3/2024,C099,Ada Bello,Unknown,South,Port Harcourt,Home & Kitchen,Kettle,1,28,0%,Transfer,Amina Bello,28
+ORD00470,5/6/2024,C112,Ola Ibrahim,Male,West,Abeokuta,Beauty,Perfume,1,65,0%,Cash,Tunde Adeyemi,65
+ORD00385,5/18/2024,C091,Halima Okafor,Male,West,Ibadan,Beauty,Lipstick,1,14,0%,Card,Amina Bello,14
+ORD00717,5/23/2024,C114,Chika Eze,Female,South,Lagos,Groceries,Cooking Oil 3L,1,14,0%,Card,Ngozi Eze,14
+ORD00494,5/30/2024,C066,Bayo Nwosu,Male,South,Port Harcourt,Electronics,Smart Watch,1,150,0%,Card,Sola Ade,150
+ORD00727,6/10/2024,C102,Nneka Lawal,Male,West,Ibadan,Beauty,Lipstick,1,14,5%,Cash,Amina Bello,13.3
+ORD00418,6/13/2024,C091,Halima Okafor,Male,West,Unknown,Groceries,Pasta Pack,1,3,10%,Transfer,Ifeanyi Obi,2.7
+ORD00784,6/16/2024,C060,Gbenga Obi,Male,South,Port Harcourt,Clothing,Hoodie,1,40,0%,Mobile Money,Ifeanyi Obi,40
+ORD00689,6/20/2024,C103,Seun Eze,Female,North,Kaduna,Home & Kitchen,Cutlery Set,1,30,15%,Transfer,Amina Bello,25.5
+ORD00690,6/22/2024,C081,Gbenga Musa,Male,East,Aba,Groceries,Cereal Box,1,5,15%,Cash,Tunde Adeyemi,4.25
+ORD00804,7/2/2024,C115,Gbenga Okafor,Male,North,Kaduna,Groceries,Pasta Pack,1,3,15%,Cash,Ngozi Eze,2.55
+ORD00200,7/9/2024,C094,Musa Adeyemi,Female,South,Port Harcourt,Groceries,Pasta Pack,1,3,15%,Transfer,Sola Ade,2.55
+ORD00771,7/19/2024,C068,Musa Bello,Male,North,Kaduna,Clothing,Hoodie,1,40,0%,Cash,Sola Ade,40
+ORD00765,7/29/2024,C034,Queen Lawal,Male,South,Port Harcourt,Home & Kitchen,Air Fryer,1,90,15%,Transfer,Chidi Okafor,76.5
+ORD00132,8/17/2024,C050,Halima Ibrahim,Female,South,Lagos,Electronics,USB-C Charger,1,18,0%,Transfer,Chidi Okafor,18
+ORD00966,8/17/2024,C047,Chika Adeyemi,Female,North,Kaduna,Beauty,Face Cream,1,22,0%,Mobile Money,Tunde Adeyemi,22
+ORD00513,9/1/2024,C022,Seun Balogun,Male,West,Ibadan,Electronics,USB-C Charger,1,18,0%,Transfer,Ngozi Eze,18
+ORD00493,9/6/2024,C107,Kemi Obi,Unknown,South,Lagos,Groceries,Rice 5kg,1,12,0%,Card,Ifeanyi Obi,12
+ORD00630,9/16/2024,C026,Emeka Nwosu,Female,North,Kaduna,Electronics,Smart Watch,1,150,5%,Card,Sola Ade,142.5
+ORD00064,9/18/2024,C082,Bayo Bello,Female,East,Aba,Home & Kitchen,Bedsheet Set,1,48,20%,Transfer,Ifeanyi Obi,38.4
+ORD00692,9/20/2024,C079,Dayo Nwosu,Male,East,Enugu,Home & Kitchen,Cutlery Set,1,30,15%,Card,Sola Ade,25.5
+ORD00431,10/11/2024,C042,Rita Eze,Female,West,Ibadan,Clothing,Hoodie,1,40,10%,Mobile Money,Ngozi Eze,36
+ORD00460,10/16/2024,C050,Halima Ibrahim,Female,South,Port Harcourt,Home & Kitchen,Kettle,1,28,10%,Mobile Money,Ngozi Eze,25.2
+ORD00389,10/18/2024,C108,Gbenga Obi,Female,South,Lagos,Home & Kitchen,Blender,1,55,5%,Card,Sola Ade,52.25
+ORD00550,11/2/2024,C002,Halima Okafor,Male,North,Kaduna,Groceries,Coffee 500g,1,11,20%,Transfer,Sola Ade,8.8
+ORD00035,11/8/2024,C039,Chika Nwosu,Male,South,Lagos,Beauty,Lipstick,1,14,10%,Card,Ifeanyi Obi,12.6
+ORD00842,11/11/2024,C047,Chika Adeyemi,Female,North,Kano,Groceries,Pasta Pack,1,3,15%,Cash,Unknown,2.55
+ORD00772,11/21/2024,C051,Dayo Bello,Female,East,Aba,Clothing,Sneakers,1,70,15%,Mobile Money,Chidi Okafor,59.5
+ORD00817,11/24/2024,C087,Seun Nwosu,Male,West,Ibadan,Home & Kitchen,Cutlery Set,1,30,0%,Card,Tunde Adeyemi,30
+ORD00555,11/24/2024,C080,Jide Lawal,Male,East,Enugu,Groceries,Cooking Oil 3L,1,14,0%,Cash,Chidi Okafor,14
+ORD00597,12/18/2024,C045,Ada Lawal,Male,South,Port Harcourt,Clothing,Hoodie,1,40,20%,Card,Tunde Adeyemi,32
+ORD00098,12/25/2024,C035,Lola Okafor,male,East,Enugu,Home & Kitchen,Cutlery Set,1,30,0%,Mobile Money,Amina Bello,30
+ORD00862,12/28/2024,C120,Funke Nwosu,Female,North,Kaduna,Clothing,Sneakers,1,70,0%,Mobile Money,Tunde Adeyemi,70
+ORD00677,1/13/2025,C110,Rita Adeyemi,Female,East,Aba,Home & Kitchen,Blender,1,55,0%,Card,Tunde Adeyemi,55
+ORD00384,1/17/2025,C095,Gbenga Ibrahim,Female,East,Enugu,Groceries,Cereal Box,1,5,10%,Card,Tunde Adeyemi,4.5
+ORD00652,1/18/2025,C039,Chika Nwosu,Male,South,Lagos,Clothing,T-Shirt,1,15,20%,Cash,Ngozi Eze,12
+ORD00453,1/21/2025,C023,Musa Ibrahim,Male,East,Aba,Beauty,Face Cream,1,22,5%,Transfer,Chidi Okafor,20.9
+ORD00608,1/31/2025,C036,Peter Adeyemi,Male,East,Aba,Electronics,USB-C Charger,1,18,10%,Card,Chidi Okafor,16.2
+ORD00844,2/1/2025,C111,Gbenga Obi,Female,West,Abeokuta,Clothing,Sneakers,1,70,5%,Transfer,Amina Bello,66.5
+ORD00509,2/2/2025,C079,Dayo Nwosu,Male,East,Enugu,Electronics,Bluetooth Speaker,1,60,20%,Card,Ngozi Eze,48
+ORD00357,2/4/2025,C023,Musa Ibrahim,Male,East,Aba,Electronics,Smart Watch,1,150,0%,Card,Ifeanyi Obi,150
+ORD00010,2/7/2025,C080,Unknown,Male,East,Aba,Beauty,Face Cream,1,22,0%,Card,Ngozi Eze,22
+ORD00047,2/27/2025,C112,Ola Ibrahim,Male,West,Abeokuta,Beauty,Lipstick,1,14,0%,Mobile Money,Ifeanyi Obi,14
+ORD00403,2/27/2025,C049,Gbenga Nwosu,Male,West,Ibadan,Beauty,Shampoo,1,9,20%,Card,Chidi Okafor,7.2
+ORD00941,2/28/2025,C044,Halima Eze,Male,East,Aba,Groceries,Cooking Oil 3L,1,14,20%,Mobile Money,Tunde Adeyemi,11.2
+ORD00070,3/27/2025,C013,Seun Eze,Male,North,Kaduna,Electronics,USB-C Charger,1,18,10%,Transfer,Amina Bello,16.2
+ORD00149,4/2/2025,C089,Bayo Balogun,Male,South,Port Harcourt,Groceries,Pasta Pack,1,3,15%,Mobile Money,Tunde Adeyemi,2.55
+ORD00377,4/14/2025,C042,Rita Eze,Female,West,Unknown,Home & Kitchen,Kettle,1,28,20%,Cash,Ngozi Eze,22.4
+ORD00075,4/27/2025,C048,Queen Eze,Female,West,Abeokuta,Electronics,Bluetooth Speaker,1,60,10%,Card,Ifeanyi Obi,54
+ORD00894,4/27/2025,C095,Gbenga Ibrahim,Unknown,East,Aba,Groceries,Coffee 500g,1,11,20%,Card,Chidi Okafor,8.8
+ORD00533,4/29/2025,C026,Emeka Nwosu,Female,North,Kaduna,Clothing,Jeans,1,45,0%,Mobile Money,Chidi Okafor,45
+ORD00646,4/30/2025,C107,Kemi Obi,Female,South,Lagos,Home & Kitchen,Bedsheet Set,1,48,15%,Mobile Money,Chidi Okafor,40.8
+ORD00433,5/24/2025,C058,Rita Adeyemi,Male,South,Port Harcourt,Home & Kitchen,Blender,1,55,0%,Mobile Money,Amina Bello,55
+ORD00173,5/24/2025,C060,Gbenga Obi,Male,South,Port Harcourt,Groceries,Pasta Pack,1,3,0%,Unknown,Chidi Okafor,3
+ORD00124,6/3/2025,C010,Lola Lawal,Female,North,Kaduna,Home & Kitchen,Blender,1,55,15%,Card,Sola Ade,46.75
+ORD00749,6/27/2025,C010,Lola Lawal,male,North,Kaduna,Groceries,Pasta Pack,1,3,0%,Transfer,Ifeanyi Obi,3
+ORD00798,7/4/2025,C025,Seun Obi,Female,South,Unknown,Home & Kitchen,Air Fryer,1,90,15%,Card,Sola Ade,76.5
+ORD00812,7/7/2025,C034,Queen Lawal,Male,South,Lagos,Beauty,Shampoo,1,9,20%,Mobile Money,Amina Bello,7.2
+ORD00527,7/7/2025,C103,Seun Eze,Female,North,Kaduna,Groceries,Coffee 500g,1,11,10%,Mobile Money,Ifeanyi Obi,9.9
+ORD00244,7/10/2025,C119,Ada Bello,Female,South,Port Harcourt,Electronics,USB-C Charger,1,18,0%,Cash,Chidi Okafor,18
+ORD00702,7/14/2025,C089,Bayo Balogun,Male,South,Lagos,Clothing,Hoodie,1,40,15%,Cash,Amina Bello,34
+ORD00543,7/15/2025,C013,Seun Eze,Male,North,Kaduna,Electronics,Headphones,1,85,0%,Cash,Amina Bello,85
+ORD00139,7/21/2025,C070,Ife Eze,Female,South,Port Harcourt,Beauty,Body Lotion,1,12,5%,Cash,Ifeanyi Obi,11.4
+ORD00648,7/22/2025,C039,Chika Nwosu,Male,South,Port Harcourt,Beauty,Shampoo,1,9,0%,Transfer,Amina Bello,9
+ORD00863,7/26/2025,C051,Dayo Bello,Female,East,Enugu,Home & Kitchen,Air Fryer,1,90,10%,Transfer,Chidi Okafor,81
+ORD00097,7/28/2025,C074,Rita Eze,Female,South,Port Harcourt,Clothing,Sneakers,1,70,10%,Card,Chidi Okafor,63
+ORD00068,8/2/2025,C051,Dayo Bello,Female,East,Aba,Home & Kitchen,Blender,1,55,10%,Transfer,Chidi Okafor,49.5
+ORD00645,8/5/2025,C043,Lola Ibrahim,Female,North,Kano,Home & Kitchen,Bedsheet Set,1,48,20%,Card,Tunde Adeyemi,38.4
+ORD00516,8/11/2025,C025,Seun Obi,Female,South,Lagos,Groceries,Coffee 500g,1,11,0%,Mobile Money,Sola Ade,11
+ORD00033,8/13/2025,C052,Nneka Obi,Female,North,Kano,Groceries,Rice 5kg,1,12,0%,Transfer,Amina Bello,12
+ORD00519,8/23/2025,C100,Seun Musa,Male,North,Kano,Groceries,Coffee 500g,1,11,5%,Transfer,Amina Bello,10.45
+ORD00218,8/31/2025,C027,Bayo Bello,female,South,Lagos,Electronics,Wireless Mouse,1,25,5%,Card,Ifeanyi Obi,23.75
+ORD00632,9/6/2025,C057,Chika Ibrahim,Male,North,Kaduna,Electronics,Smart Watch,1,150,0%,Card,Amina Bello,150
+ORD00623,9/19/2025,C022,Seun Balogun,Male,West,Ibadan,Groceries,Pasta Pack,1,3,15%,Mobile Money,Ifeanyi Obi,2.55
+ORD00721,9/25/2025,C084,Ife Okafor,Female,West,Ibadan,Electronics,Headphones,1,85,0%,Cash,Chidi Okafor,85
+ORD00413,9/30/2025,C113,Unknown,Female,East,Enugu,Home & Kitchen,Kettle,1,28,10%,Cash,Ifeanyi Obi,25.2
+ORD00345,10/7/2025,C026,Emeka Nwosu,Female,North,Kaduna,Beauty,Perfume,1,65,5%,Mobile Money,Sola Ade,61.75
+ORD00405,10/11/2025,C043,Lola Ibrahim,Female,North,Kaduna,Clothing,Hoodie,1,40,0%,Transfer,Unknown,40
+ORD00674,10/13/2025,C028,Nneka Lawal,Male,West,Ibadan,Clothing,Jacket,1,95,20%,Card,Ngozi Eze,76
+ORD00495,10/14/2025,C052,Nneka Obi,Female,North,Kaduna,Beauty,Body Lotion,1,12,15%,Cash,Chidi Okafor,10.2
+ORD00996,10/15/2025,C035,Lola Okafor,Male,East,Enugu,Beauty,Lipstick,1,14,0%,Card,Unknown,14
+ORD00759,10/22/2025,C045,Ada Lawal,Male,South,Lagos,Groceries,Coffee 500g,1,11,0%,Cash,Amina Bello,11
+ORD00590,10/30/2025,C054,Dayo Eze,Male,South,Port Harcourt,Electronics,Bluetooth Speaker,1,60,15%,Cash,Tunde Adeyemi,51
+ORD00084,11/7/2025,C033,Queen Okafor,Male,East,Enugu,Clothing,T-Shirt,1,15,0%,Cash,Chidi Okafor,15
+ORD00391,11/29/2025,C053,Dayo Adeyemi,Female,East,Enugu,Beauty,Face Cream,1,22,5%,Card,Sola Ade,20.9
+ORD00466,1/7/2024,C087,Seun Nwosu,male,West,Ibadan,Electronics,Smart Watch,2,150,20%,Cash,Tunde Adeyemi,240
+ORD00042,1/27/2024,C042,Rita Eze,Female,West,Ibadan,Beauty,Shampoo,2,9,0%,Transfer,Sola Ade,18
+ORD00905,2/2/2024,C021,Musa Musa,Male,South,Port Harcourt,Clothing,Jacket,2,95,0%,Cash,Sola Ade,190
+ORD00351,2/8/2024,C040,Peter Nwosu,Male,East,Enugu,Clothing,Sneakers,2,70,0%,Card,Amina Bello,140
+ORD00734,2/14/2024,C043,Lola Ibrahim,female,North,Kano,Beauty,Lipstick,2,14,15%,Card,Chidi Okafor,23.8
+ORD00884,2/18/2024,C055,Rita Ibrahim,Male,West,Ibadan,Home & Kitchen,Kettle,2,28,0%,Mobile Money,Ngozi Eze,56
+ORD00344,3/3/2024,C113,Funke Bello,Female,East,Aba,Beauty,Lipstick,2,14,0%,Mobile Money,Unknown,28
+ORD00136,3/5/2024,C102,Nneka Lawal,Male,West,Abeokuta,Beauty,Lipstick,2,14,20%,Cash,Ifeanyi Obi,22.4
+ORD00914,3/12/2024,C019,Unknown,Male,East,Aba,Electronics,Smart Watch,2,150,0%,Mobile Money,Chidi Okafor,300
+ORD00861,3/15/2024,C055,Rita Ibrahim,female,West,Ibadan,Beauty,Shampoo,2,9,10%,Cash,Tunde Adeyemi,16.2
+ORD00208,3/20/2024,C058,Rita Adeyemi,Male,South,Lagos,Beauty,Shampoo,2,9,0%,Card,Chidi Okafor,18
+ORD00510,3/31/2024,C119,Ada Bello,Female,South,Unknown,Beauty,Lipstick,2,14,0%,Transfer,Amina Bello,28
+ORD00420,4/2/2024,C086,Emeka Nwosu,Male,East,Enugu,Groceries,Cooking Oil 3L,2,14,15%,Transfer,Ifeanyi Obi,23.8
+ORD00795,4/8/2024,C009,Chika Obi,Male,East,Enugu,Home & Kitchen,Blender,2,55,10%,Card,Chidi Okafor,99
+ORD00524,5/2/2024,C046,Ada Bello,Male,South,Port Harcourt,Clothing,T-Shirt,2,15,15%,Cash,Sola Ade,25.5
+ORD00626,5/6/2024,C033,Queen Okafor,Male,East,Aba,Home & Kitchen,Air Fryer,2,90,0%,Transfer,Amina Bello,180
+ORD00340,5/11/2024,C009,Chika Obi,Male,East,Aba,Clothing,Sneakers,2,70,20%,Cash,Amina Bello,112
+ORD00409,5/12/2024,C089,Bayo Balogun,Male,South,Port Harcourt,Home & Kitchen,Cutlery Set,2,30,5%,Card,Amina Bello,57
+ORD00637,5/17/2024,C009,Chika Obi,Male,East,Aba,Home & Kitchen,Bedsheet Set,2,48,15%,Transfer,Sola Ade,81.6
+ORD00998,5/17/2024,C033,Queen Okafor,Male,East,Aba,Beauty,Face Cream,2,22,0%,Transfer,Chidi Okafor,44
+ORD00052,5/19/2024,C118,Peter Obi,Male,South,Port Harcourt,Beauty,Body Lotion,2,12,0%,Transfer,Sola Ade,24
+ORD00769,5/22/2024,C015,Dayo Obi,Male,West,Ibadan,Groceries,Rice 5kg,2,12,0%,Mobile Money,Sola Ade,24
+ORD00171,5/24/2024,C035,Lola Okafor,Male,East,Aba,Groceries,Cooking Oil 3L,2,14,0%,Mobile Money,Unknown,28
+ORD00499,6/2/2024,C067,Chika Lawal,Male,South,Port Harcourt,Beauty,Lipstick,2,14,0%,Cash,Sola Ade,28
+ORD00907,6/3/2024,C099,Ada Bello,Female,South,Lagos,Beauty,Shampoo,2,9,15%,Mobile Money,Ngozi Eze,15.3
+ORD00333,6/8/2024,C018,Rita Eze,Male,West,Abeokuta,Beauty,Face Cream,2,22,0%,Mobile Money,Tunde Adeyemi,44
+ORD00707,6/14/2024,C089,Bayo Balogun,Male,South,Lagos,Home & Kitchen,Cutlery Set,2,30,0%,Mobile Money,Ngozi Eze,60
+ORD00983,6/15/2024,C039,Chika Nwosu,Male,South,Lagos,Groceries,Pasta Pack,2,3,5%,Card,Chidi Okafor,5.7
+ORD00283,6/20/2024,C108,Gbenga Obi,Female,South,Lagos,Groceries,Coffee 500g,2,11,10%,Card,Tunde Adeyemi,19.8
+ORD00456,7/7/2024,C041,Queen Lawal,Female,South,Lagos,Beauty,Perfume,2,65,20%,Mobile Money,Sola Ade,104
+ORD00217,7/12/2024,C045,Ada Lawal,Male,South,Port Harcourt,Clothing,Hoodie,2,40,0%,Cash,Unknown,80
+ORD00891,7/14/2024,C017,Gbenga Musa,Male,South,Lagos,Clothing,T-Shirt,2,15,20%,Card,Amina Bello,24
+ORD00017,7/22/2024,C087,Seun Nwosu,Female,West,Ibadan,Groceries,Coffee 500g,2,11,10%,Cash,Ifeanyi Obi,19.8
+ORD00750,7/31/2024,C079,Dayo Nwosu,Male,East,Aba,Beauty,Body Lotion,2,12,10%,Card,Sola Ade,21.6
+ORD00060,8/20/2024,C009,Chika Obi,Male,East,Enugu,Clothing,Hoodie,2,40,5%,Cash,Ngozi Eze,76
+ORD00764,8/31/2024,C108,Gbenga Obi,Female,South,Port Harcourt,Clothing,Jeans,2,45,0%,Card,Ngozi Eze,90
+ORD00797,9/4/2024,C021,Musa Musa,Unknown,South,Lagos,Beauty,Body Lotion,2,12,0%,Card,Ifeanyi Obi,24
+ORD00315,9/7/2024,C056,Funke Musa,Female,South,Lagos,Clothing,T-Shirt,2,15,5%,Mobile Money,Sola Ade,28.5
+ORD00360,9/19/2024,C032,Funke Ibrahim,Male,East,Enugu,Electronics,USB-C Charger,2,18,15%,Cash,Ngozi Eze,30.6
+ORD00710,9/22/2024,C079,Dayo Nwosu,Male,East,Enugu,Electronics,Headphones,2,85,0%,Cash,Sola Ade,170
+ORD00363,9/24/2024,C038,Seun Bello,Unknown,West,Abeokuta,Electronics,USB-C Charger,2,18,0%,Cash,Ngozi Eze,36
+ORD00290,9/30/2024,C038,Seun Bello,Male,West,Abeokuta,Home & Kitchen,Kettle,2,28,0%,Card,Tunde Adeyemi,56
+ORD00145,10/6/2024,C046,Ada Bello,Male,South,Port Harcourt,Electronics,USB-C Charger,2,18,20%,Mobile Money,Ngozi Eze,28.8
+ORD00757,10/9/2024,C010,Lola Lawal,Unknown,North,Kano,Electronics,Bluetooth Speaker,2,60,15%,Card,Chidi Okafor,102
+ORD00936,10/11/2024,C070,Ife Eze,Female,South,Lagos,Electronics,Headphones,2,85,20%,Cash,Sola Ade,136
+ORD00177,10/13/2024,C065,Unknown,Female,South,Lagos,Groceries,Cereal Box,2,5,0%,Mobile Money,Unknown,10
+ORD00262,10/25/2024,C060,Gbenga Obi,Male,South,Port Harcourt,Clothing,Sneakers,2,70,20%,Unknown,Chidi Okafor,112
+ORD00135,11/4/2024,C100,Seun Musa,Female,North,Kano,Home & Kitchen,Air Fryer,2,90,0%,Mobile Money,Ifeanyi Obi,180
+ORD00016,11/14/2024,C078,Dayo Okafor,Female,North,Kano,Electronics,Bluetooth Speaker,2,60,10%,Transfer,Sola Ade,108
+ORD00376,11/23/2024,C019,Musa Musa,Female,East,Unknown,Beauty,Shampoo,2,9,0%,Mobile Money,Sola Ade,18
+ORD00046,11/27/2024,C012,Chika Nwosu,Female,East,Aba,Home & Kitchen,Cutlery Set,2,30,20%,Cash,Ifeanyi Obi,48
+ORD00100,11/28/2024,C021,Musa Musa,Male,South,Lagos,Home & Kitchen,Cutlery Set,2,30,0%,Card,Sola Ade,60
+ORD00634,12/5/2024,C074,Rita Eze,Female,South,Lagos,Beauty,Shampoo,2,9,0%,Mobile Money,Chidi Okafor,18
+ORD00967,12/8/2024,C001,Dayo Adeyemi,Female,South,Lagos,Groceries,Cooking Oil 3L,2,14,10%,Card,Ifeanyi Obi,25.2
+ORD00776,12/9/2024,C039,Chika Nwosu,Male,South,Port Harcourt,Groceries,Cereal Box,2,5,10%,Cash,Amina Bello,9
+ORD00694,12/17/2024,C103,Seun Eze,Female,North,Kano,Beauty,Face Cream,2,22,0%,Mobile Money,Unknown,44
+ORD00212,12/18/2024,C010,Lola Lawal,Female,North,Kano,Electronics,Headphones,2,85,10%,Cash,Ngozi Eze,153
+ORD00676,12/18/2024,C073,Ola Lawal,Male,North,Kano,Home & Kitchen,Bedsheet Set,2,48,10%,Mobile Money,Chidi Okafor,86.4
+ORD00870,12/23/2024,C015,Dayo Obi,Female,West,Abeokuta,Clothing,T-Shirt,2,15,0%,Card,Chidi Okafor,30
+ORD00770,12/31/2024,C108,Gbenga Obi,male,South,Lagos,Clothing,Sneakers,2,70,0%,Card,Sola Ade,140
+ORD00929,1/13/2025,C005,Rita Eze,Female,South,Unknown,Clothing,Jacket,2,95,10%,Cash,Amina Bello,171
+ORD00873,1/17/2025,C088,Emeka Adeyemi,Female,East,Unknown,Electronics,Headphones,2,85,20%,Card,Amina Bello,136
+ORD00945,1/19/2025,C053,Dayo Adeyemi,Female,East,Enugu,Home & Kitchen,Cutlery Set,2,30,0%,Card,Sola Ade,60
+ORD00655,1/31/2025,C093,Halima Musa,Male,North,Kaduna,Electronics,Headphones,2,85,0%,Cash,Unknown,170
+ORD00387,2/10/2025,C106,Dayo Musa,Female,West,Ibadan,Groceries,Cereal Box,2,5,15%,Card,Tunde Adeyemi,8.5
+ORD00324,2/14/2025,C103,Seun Eze,male,North,Kaduna,Beauty,Face Cream,2,22,5%,Cash,Tunde Adeyemi,41.8
+ORD00974,2/15/2025,C007,Funke Obi,Female,East,Aba,Home & Kitchen,Bedsheet Set,2,48,10%,Card,Sola Ade,86.4
+ORD00793,3/11/2025,C027,Bayo Bello,Male,South,Lagos,Clothing,T-Shirt,2,15,0%,Mobile Money,Ngozi Eze,30
+ORD00286,3/11/2025,C057,Chika Ibrahim,Male,North,Kano,Beauty,Perfume,2,65,15%,Transfer,Amina Bello,110.5
+ORD00093,3/18/2025,C107,Kemi Obi,Female,South,Port Harcourt,Electronics,Wireless Mouse,2,25,15%,Card,Sola Ade,42.5
+ORD00108,3/23/2025,C059,Funke Obi,Female,West,Abeokuta,Home & Kitchen,Blender,2,55,0%,Cash,Sola Ade,110
+ORD00041,3/24/2025,C065,Bayo Adeyemi,Female,South,Lagos,Beauty,Lipstick,2,14,10%,Mobile Money,Ifeanyi Obi,25.2
+ORD00040,3/25/2025,C077,Tola Nwosu,Male,East,Aba,Beauty,Shampoo,2,9,5%,Cash,Tunde Adeyemi,17.1
+ORD00057,3/26/2025,C076,Jide Okafor,Female,East,Aba,Home & Kitchen,Blender,2,55,10%,Cash,Ifeanyi Obi,99
+ORD00538,4/2/2025,C087,Seun Nwosu,Male,West,Abeokuta,Beauty,Lipstick,2,14,5%,Mobile Money,Ifeanyi Obi,26.6
+ORD00756,4/13/2025,C048,Queen Eze,female,West,Abeokuta,Electronics,Bluetooth Speaker,2,60,0%,Card,Tunde Adeyemi,120
+ORD00686,4/21/2025,C094,Musa Adeyemi,Female,South,Lagos,Beauty,Shampoo,2,9,10%,Card,Ngozi Eze,16.2
+ORD00230,4/22/2025,C047,Chika Adeyemi,Female,North,Kaduna,Beauty,Lipstick,2,14,20%,Transfer,Chidi Okafor,22.4
+ORD00706,4/23/2025,C024,Emeka Eze,male,West,Abeokuta,Home & Kitchen,Cutlery Set,2,30,15%,Transfer,Ngozi Eze,51
+ORD00369,4/29/2025,C022,Seun Balogun,Male,West,Abeokuta,Home & Kitchen,Blender,2,55,0%,Mobile Money,Ngozi Eze,110
+ORD00666,5/1/2025,C063,Emeka Eze,Female,South,Port Harcourt,Electronics,Wireless Mouse,2,25,0%,Transfer,Chidi Okafor,50
+ORD00270,5/2/2025,C067,Chika Lawal,Female,South,Port Harcourt,Groceries,Pasta Pack,2,3,5%,Transfer,Amina Bello,5.7
+ORD00256,5/10/2025,C036,Peter Adeyemi,Male,East,Aba,Groceries,Pasta Pack,2,3,0%,Card,Ifeanyi Obi,6
+ORD00605,5/11/2025,C066,Bayo Nwosu,Male,South,Lagos,Electronics,USB-C Charger,2,18,0%,Mobile Money,Sola Ade,36
+ORD00588,5/14/2025,C042,Rita Eze,Female,West,Unknown,Groceries,Cooking Oil 3L,2,14,10%,Cash,Ifeanyi Obi,25.2
+ORD00427,5/14/2025,C004,Chika Eze,Male,North,Unknown,Clothing,Sneakers,2,70,5%,Cash,Amina Bello,133
+ORD00903,5/18/2025,C026,Emeka Nwosu,Female,North,Kaduna,Clothing,Jacket,2,95,20%,Transfer,Tunde Adeyemi,152
+ORD00872,5/25/2025,C118,Peter Obi,Male,South,Unknown,Electronics,Bluetooth Speaker,2,60,0%,Transfer,Ifeanyi Obi,120
+ORD00309,5/26/2025,C050,Halima Ibrahim,Female,South,Lagos,Electronics,Bluetooth Speaker,2,60,10%,Card,Tunde Adeyemi,108
+ORD00755,5/28/2025,C045,Ada Lawal,Male,South,Port Harcourt,Groceries,Coffee 500g,2,11,5%,Mobile Money,Sola Ade,20.9
+ORD00691,6/1/2025,C063,Emeka Eze,Female,South,Port Harcourt,Electronics,Bluetooth Speaker,2,60,20%,Transfer,Chidi Okafor,96
+ORD00847,6/2/2025,C106,Dayo Musa,Female,West,Abeokuta,Clothing,Hoodie,2,40,0%,Unknown,Ngozi Eze,80
+ORD00735,6/11/2025,C101,Tola Obi,Female,East,Enugu,Electronics,Headphones,2,85,0%,Transfer,Sola Ade,170
+ORD00562,6/17/2025,C021,Musa Musa,Male,South,Port Harcourt,Electronics,Smart Watch,2,150,0%,Transfer,Chidi Okafor,300
+ORD00882,6/23/2025,C029,Musa Lawal,Female,East,Aba,Clothing,Sneakers,2,70,0%,Mobile Money,Amina Bello,140
+ORD00928,6/25/2025,C059,Funke Obi,Female,West,Ibadan,Clothing,Jacket,2,95,15%,Mobile Money,Ngozi Eze,161.5
+ORD00731,6/26/2025,C031,Kemi Bello,Female,West,Abeokuta,Clothing,T-Shirt,2,15,10%,Card,Ngozi Eze,27
+ORD00129,7/21/2025,C007,Funke Obi,Female,East,Enugu,Groceries,Pasta Pack,2,3,15%,Card,Unknown,5.1
+ORD00672,7/22/2025,C077,Unknown,Male,East,Aba,Groceries,Pasta Pack,2,3,20%,Unknown,Tunde Adeyemi,4.8
+ORD00986,7/22/2025,C010,Lola Lawal,Female,North,Kaduna,Home & Kitchen,Blender,2,55,0%,Mobile Money,Chidi Okafor,110
+ORD00668,7/23/2025,C102,Nneka Lawal,Male,West,Abeokuta,Electronics,USB-C Charger,2,18,20%,Transfer,Ngozi Eze,28.8
+ORD00170,7/29/2025,C098,Ife Balogun,Unknown,East,Enugu,Home & Kitchen,Kettle,2,28,0%,Mobile Money,Amina Bello,56
+ORD00402,8/17/2025,C061,Musa Adeyemi,Female,East,Enugu,Electronics,Smart Watch,2,150,5%,Cash,Ifeanyi Obi,285
+ORD00488,8/24/2025,C084,Ife Okafor,Female,West,Abeokuta,Groceries,Pasta Pack,2,3,10%,Mobile Money,Chidi Okafor,5.4
+ORD00378,8/25/2025,C020,Bayo Eze,Male,East,Enugu,Clothing,Jacket,2,95,0%,Transfer,Sola Ade,190
+ORD00121,9/1/2025,C040,Peter Nwosu,Male,East,Aba,Groceries,Cooking Oil 3L,2,14,0%,Transfer,Chidi Okafor,28
+ORD00592,9/1/2025,C087,Seun Nwosu,Male,West,Abeokuta,Groceries,Coffee 500g,2,11,0%,Transfer,Ngozi Eze,22
+ORD00491,9/8/2025,C024,Emeka Eze,Female,West,Ibadan,Clothing,Hoodie,2,40,15%,Mobile Money,Tunde Adeyemi,68
+ORD00908,9/17/2025,C108,Gbenga Obi,male,South,Lagos,Electronics,Wireless Mouse,2,25,20%,Cash,Chidi Okafor,40
+ORD00704,9/26/2025,C025,Seun Obi,male,South,Lagos,Electronics,Wireless Mouse,2,25,0%,Cash,Ifeanyi Obi,50
+ORD00825,10/1/2025,C074,Rita Eze,Female,South,Lagos,Groceries,Cooking Oil 3L,2,14,15%,Transfer,Tunde Adeyemi,23.8
+ORD00319,10/4/2025,C009,Chika Obi,Male,East,Aba,Home & Kitchen,Kettle,2,28,5%,Transfer,Amina Bello,53.2
+ORD00265,10/15/2025,C090,Dayo Balogun,Female,South,Lagos,Beauty,Body Lotion,2,12,0%,Transfer,Chidi Okafor,24
+ORD00115,10/22/2025,C048,Queen Eze,Female,West,Abeokuta,Home & Kitchen,Blender,2,55,10%,Mobile Money,Sola Ade,99
+ORD00937,10/22/2025,C081,Gbenga Musa,Female,East,Enugu,Home & Kitchen,Kettle,2,28,15%,Card,Sola Ade,47.6
+ORD00383,10/23/2025,C094,Musa Adeyemi,Female,South,Port Harcourt,Groceries,Cereal Box,2,5,0%,Card,Ngozi Eze,10
+ORD00225,10/24/2025,C033,Queen Okafor,Male,East,Aba,Clothing,Hoodie,2,40,5%,Cash,Sola Ade,76
+ORD00671,11/9/2025,C089,Bayo Balogun,Male,South,Port Harcourt,Clothing,Jeans,2,45,15%,Cash,Sola Ade,76.5
+ORD00879,11/12/2025,C078,Dayo Okafor,male,North,Unknown,Clothing,Hoodie,2,40,20%,Card,Ngozi Eze,64
+ORD00204,11/14/2025,C047,Chika Adeyemi,Female,North,Kaduna,Clothing,T-Shirt,2,15,5%,Card,Ngozi Eze,28.5
+ORD00473,11/18/2025,C071,Ife Obi,Male,East,Enugu,Electronics,USB-C Charger,2,18,0%,Card,Ifeanyi Obi,36
+ORD00948,11/22/2025,C035,Lola Okafor,Male,East,Enugu,Beauty,Body Lotion,2,12,0%,Transfer,Sola Ade,24
+ORD00596,12/2/2025,C035,Lola Okafor,Unknown,East,Aba,Groceries,Pasta Pack,2,3,0%,Mobile Money,Tunde Adeyemi,6
+ORD00088,12/3/2025,C109,Tola Lawal,Female,West,Abeokuta,Groceries,Coffee 500g,2,11,5%,Cash,Amina Bello,20.9
+ORD00339,12/3/2025,C106,Dayo Musa,Female,West,Abeokuta,Groceries,Pasta Pack,2,3,10%,Cash,Amina Bello,5.4
+ORD00414,12/7/2025,C108,Gbenga Obi,Female,South,Unknown,Electronics,Wireless Mouse,2,25,5%,Mobile Money,Amina Bello,47.5
+ORD00205,12/7/2025,C088,Emeka Adeyemi,Female,East,Aba,Beauty,Shampoo,2,9,15%,Transfer,Sola Ade,15.3
+ORD00902,12/8/2025,C080,Jide Lawal,Male,East,Aba,Clothing,Hoodie,2,40,15%,Card,Chidi Okafor,68
+ORD00372,12/14/2025,C073,Ola Lawal,Male,North,Kaduna,Electronics,Bluetooth Speaker,2,60,0%,Transfer,Sola Ade,120
+ORD00542,12/18/2025,C017,Gbenga Musa,Male,South,Lagos,Clothing,Hoodie,2,40,0%,Mobile Money,Amina Bello,80
+ORD00752,12/22/2025,C047,Chika Adeyemi,Female,North,Kano,Clothing,Jacket,2,95,10%,Card,Tunde Adeyemi,171
+ORD00549,1/1/2024,C020,Bayo Eze,Male,East,Aba,Home & Kitchen,Blender,3,55,0%,Mobile Money,Sola Ade,165
+ORD00030,1/15/2024,C047,Chika Adeyemi,Female,North,Kano,Clothing,Hoodie,3,40,0%,Cash,Sola Ade,120
+ORD00955,1/17/2024,C059,Funke Obi,Female,West,Ibadan,Beauty,Shampoo,3,9,15%,Cash,Amina Bello,22.95
+ORD00989,1/22/2024,C108,Gbenga Obi,Female,South,Lagos,Home & Kitchen,Blender,3,55,5%,Transfer,Chidi Okafor,156.75
+ORD00412,1/23/2024,C029,Musa Lawal,Female,East,Aba,Clothing,Jeans,3,45,0%,Cash,Unknown,135
+ORD00353,1/23/2024,C023,Musa Ibrahim,Male,East,Enugu,Home & Kitchen,Blender,3,55,10%,Cash,Sola Ade,148.5
+ORD00931,1/29/2024,C039,Chika Nwosu,Male,South,Port Harcourt,Home & Kitchen,Bedsheet Set,3,48,0%,Unknown,Tunde Adeyemi,144
+ORD00374,2/5/2024,C039,Chika Nwosu,Male,South,Port Harcourt,Electronics,Headphones,3,85,0%,Card,Chidi Okafor,255
+ORD00151,2/5/2024,C109,Tola Lawal,Female,West,Ibadan,Beauty,Lipstick,3,14,0%,Transfer,Tunde Adeyemi,42
+ORD00915,2/7/2024,C056,Funke Musa,female,South,Lagos,Electronics,Headphones,3,85,10%,Transfer,Ngozi Eze,229.5
+ORD00930,2/11/2024,C048,Queen Eze,Female,West,Abeokuta,Beauty,Shampoo,3,9,0%,Transfer,Tunde Adeyemi,27
+ORD00574,2/14/2024,C013,Seun Eze,Male,North,Kano,Beauty,Face Cream,3,22,0%,Card,Unknown,66
+ORD00865,2/15/2024,C034,Queen Lawal,Male,South,Port Harcourt,Electronics,USB-C Charger,3,18,5%,Unknown,Ngozi Eze,51.3
+ORD00089,3/8/2024,C042,Rita Eze,Female,West,Abeokuta,Beauty,Perfume,3,65,0%,Mobile Money,Sola Ade,195
+ORD00558,3/23/2024,C060,Gbenga Obi,Male,South,Port Harcourt,Electronics,USB-C Charger,3,18,0%,Mobile Money,Amina Bello,54
+ORD00214,3/23/2024,C058,Rita Adeyemi,Male,South,Port Harcourt,Groceries,Coffee 500g,3,11,15%,Cash,Chidi Okafor,28.05
+ORD00117,3/27/2024,C058,Rita Adeyemi,Male,South,Lagos,Electronics,USB-C Charger,3,18,0%,Mobile Money,Ngozi Eze,54
+ORD00796,4/2/2024,C086,Emeka Nwosu,Male,East,Aba,Home & Kitchen,Blender,3,55,20%,Transfer,Tunde Adeyemi,132
+ORD00330,4/7/2024,C096,Halima Eze,Male,South,Port Harcourt,Electronics,Smart Watch,3,150,15%,Cash,Sola Ade,382.5
+ORD00111,4/15/2024,C105,Nneka Bello,Female,East,Enugu,Clothing,Jeans,3,45,0%,Card,Sola Ade,135
+ORD00624,4/25/2024,C058,Rita Adeyemi,Male,South,Lagos,Electronics,Smart Watch,3,150,20%,Mobile Money,Ngozi Eze,360
+ORD00472,4/27/2024,C107,Kemi Obi,Female,South,Lagos,Home & Kitchen,Air Fryer,3,90,15%,Mobile Money,Ifeanyi Obi,229.5
+ORD00050,4/30/2024,C029,Musa Lawal,Female,East,Unknown,Electronics,Headphones,3,85,5%,Transfer,Ngozi Eze,242.25
+ORD00805,5/2/2024,C057,Chika Ibrahim,Male,North,Kaduna,Beauty,Face Cream,3,22,5%,Cash,Ifeanyi Obi,62.7
+ORD00028,5/2/2024,C016,Lola Okafor,female,East,Enugu,Clothing,Hoodie,3,40,0%,Mobile Money,Tunde Adeyemi,120
+ORD00724,5/3/2024,C104,Nneka Adeyemi,Male,East,Enugu,Groceries,Pasta Pack,3,3,0%,Cash,Sola Ade,9
+ORD00297,5/7/2024,C013,Seun Eze,Male,North,Kaduna,Groceries,Rice 5kg,3,12,5%,Cash,Ngozi Eze,34.2
+ORD00792,5/11/2024,C105,Nneka Bello,Male,East,Enugu,Electronics,Bluetooth Speaker,3,60,15%,Cash,Chidi Okafor,153
+ORD00545,5/14/2024,C037,Jide Eze,Male,South,Unknown,Groceries,Cooking Oil 3L,3,14,0%,Transfer,Tunde Adeyemi,42
+ORD00586,6/8/2024,C005,Rita Eze,Female,South,Port Harcourt,Groceries,Pasta Pack,3,3,0%,Card,Chidi Okafor,9
+ORD00399,6/23/2024,C046,Ada Bello,Male,South,Lagos,Beauty,Shampoo,3,9,0%,Mobile Money,Chidi Okafor,27
+ORD00349,6/26/2024,C109,Tola Lawal,Female,West,Abeokuta,Groceries,Pasta Pack,3,3,0%,Transfer,Unknown,9
+ORD00213,7/3/2024,C005,Rita Eze,Female,South,Port Harcourt,Home & Kitchen,Bedsheet Set,3,48,20%,Transfer,Unknown,115.2
+ORD00125,7/4/2024,C049,Gbenga Nwosu,female,West,Abeokuta,Clothing,Jeans,3,45,15%,Cash,Ngozi Eze,114.75
+ORD00968,7/20/2024,C055,Rita Ibrahim,Male,West,Abeokuta,Electronics,Bluetooth Speaker,3,60,0%,Cash,Ifeanyi Obi,180
+ORD00158,7/24/2024,C066,Bayo Nwosu,Male,South,Port Harcourt,Clothing,T-Shirt,3,15,0%,Cash,Tunde Adeyemi,45
+ORD00845,8/3/2024,C120,Funke Nwosu,Unknown,North,Kaduna,Clothing,Hoodie,3,40,5%,Mobile Money,Amina Bello,114
+ORD00679,8/4/2024,C049,Gbenga Nwosu,Male,West,Ibadan,Groceries,Cereal Box,3,5,5%,Card,Sola Ade,14.25
+ORD00356,8/16/2024,C072,Ola Balogun,Male,North,Kaduna,Beauty,Shampoo,3,9,5%,Transfer,Chidi Okafor,25.65
+ORD00382,8/21/2024,C036,Peter Adeyemi,Male,East,Aba,Groceries,Rice 5kg,3,12,0%,Transfer,Tunde Adeyemi,36
+ORD00809,8/24/2024,C033,Queen Okafor,Male,East,Enugu,Groceries,Coffee 500g,3,11,0%,Cash,Amina Bello,33
+ORD00660,9/7/2024,C019,Musa Musa,Male,East,Aba,Home & Kitchen,Kettle,3,28,0%,Transfer,Sola Ade,84
+ORD00291,9/12/2024,C111,Gbenga Obi,Female,West,Abeokuta,Clothing,Jeans,3,45,15%,Card,Ifeanyi Obi,114.75
+ORD00263,9/15/2024,C082,Bayo Bello,Female,East,Aba,Home & Kitchen,Air Fryer,3,90,15%,Mobile Money,Amina Bello,229.5
+ORD00120,9/15/2024,C087,Seun Nwosu,Male,West,Ibadan,Groceries,Pasta Pack,3,3,0%,Card,Tunde Adeyemi,9
+ORD00783,9/22/2024,C094,Musa Adeyemi,Female,South,Lagos,Beauty,Face Cream,3,22,10%,Unknown,Tunde Adeyemi,59.4
+ORD00698,9/25/2024,C091,Halima Okafor,Male,West,Abeokuta,Groceries,Coffee 500g,3,11,10%,Cash,Tunde Adeyemi,29.7
+ORD00708,9/28/2024,C043,Lola Ibrahim,Female,North,Kano,Electronics,USB-C Charger,3,18,5%,Mobile Money,Chidi Okafor,51.3
+ORD00039,9/29/2024,C070,Ife Eze,Male,South,Lagos,Clothing,Jeans,3,45,0%,Card,Unknown,135
+ORD00048,9/30/2024,C057,Chika Ibrahim,Male,North,Kaduna,Electronics,Bluetooth Speaker,3,60,0%,Mobile Money,Unknown,180
+ORD00522,10/2/2024,C046,Ada Bello,Male,South,Lagos,Clothing,Jacket,3,95,15%,Mobile Money,Ifeanyi Obi,242.25
+ORD00416,10/3/2024,C085,Rita Adeyemi,Male,North,Kano,Electronics,Smart Watch,3,150,5%,Cash,Tunde Adeyemi,427.5
+ORD00740,10/14/2024,C005,Rita Eze,Female,South,Port Harcourt,Beauty,Face Cream,3,22,0%,Mobile Money,Ngozi Eze,66
+ORD00741,10/29/2024,C022,Seun Balogun,Male,West,Ibadan,Home & Kitchen,Air Fryer,3,90,20%,Card,Amina Bello,216
+ORD00767,11/23/2024,C099,Ada Bello,Female,South,Port Harcourt,Clothing,Sneakers,3,70,0%,Transfer,Ngozi Eze,210
+ORD00875,11/28/2024,C084,Ife Okafor,Female,West,Ibadan,Beauty,Lipstick,3,14,0%,Transfer,Tunde Adeyemi,42
+ORD00654,12/1/2024,C112,Ola Ibrahim,Male,West,Ibadan,Beauty,Shampoo,3,9,20%,Cash,Chidi Okafor,21.6
+ORD00141,12/6/2024,C094,Musa Adeyemi,Female,South,Port Harcourt,Electronics,Smart Watch,3,150,0%,Transfer,Ifeanyi Obi,450
+ORD00146,12/13/2024,C096,Halima Eze,Male,South,Port Harcourt,Groceries,Coffee 500g,3,11,5%,Transfer,Sola Ade,31.35
+ORD00791,12/16/2024,C114,Chika Eze,Female,South,Port Harcourt,Beauty,Body Lotion,3,12,15%,Cash,Ifeanyi Obi,30.6
+ORD00474,12/31/2024,C075,Lola Bello,Male,East,Enugu,Groceries,Pasta Pack,3,3,15%,Cash,Tunde Adeyemi,7.65
+ORD00568,1/1/2025,C025,Seun Obi,Female,South,Lagos,Electronics,Headphones,3,85,0%,Unknown,Ifeanyi Obi,255
+ORD00909,1/5/2025,C081,Gbenga Musa,Female,East,Aba,Electronics,Bluetooth Speaker,3,60,15%,Mobile Money,Sola Ade,153
+ORD00178,1/9/2025,C102,Nneka Lawal,Male,West,Abeokuta,Home & Kitchen,Kettle,3,28,0%,Cash,Amina Bello,84
+ORD00320,1/11/2025,C064,Bayo Lawal,Male,East,Enugu,Beauty,Perfume,3,65,0%,Cash,Chidi Okafor,195
+ORD00693,1/13/2025,C095,Gbenga Ibrahim,Female,East,Enugu,Clothing,Sneakers,3,70,0%,Mobile Money,Chidi Okafor,210
+ORD00092,1/18/2025,C055,Rita Ibrahim,Male,West,Abeokuta,Home & Kitchen,Cutlery Set,3,30,15%,Cash,Amina Bello,76.5
+ORD00447,1/25/2025,C067,Chika Lawal,Male,South,Lagos,Electronics,Wireless Mouse,3,25,0%,Unknown,Tunde Adeyemi,75
+ORD00303,1/26/2025,C048,Queen Eze,Female,West,Ibadan,Home & Kitchen,Air Fryer,3,90,15%,Cash,Sola Ade,229.5
+ORD00246,1/28/2025,C115,Gbenga Okafor,Male,North,Kano,Beauty,Shampoo,3,9,20%,Transfer,Amina Bello,21.6
+ORD00958,1/31/2025,C106,Dayo Musa,Female,West,Ibadan,Beauty,Shampoo,3,9,20%,Cash,Ngozi Eze,21.6
+ORD00837,2/10/2025,C115,Gbenga Okafor,Male,North,Kano,Home & Kitchen,Blender,3,55,0%,Cash,Sola Ade,165
+ORD00471,2/26/2025,C027,Bayo Bello,Unknown,South,Lagos,Home & Kitchen,Air Fryer,3,90,0%,Card,Sola Ade,270
+ORD00235,2/26/2025,C105,Nneka Bello,Female,East,Enugu,Electronics,Wireless Mouse,3,25,20%,Cash,Ifeanyi Obi,60
+ORD00775,2/28/2025,C037,Jide Eze,Male,South,Lagos,Clothing,Sneakers,3,70,20%,Card,Chidi Okafor,168
+ORD00071,3/1/2025,C117,Nneka Lawal,Male,West,Ibadan,Home & Kitchen,Cutlery Set,3,30,0%,Transfer,Sola Ade,90
+ORD00927,3/2/2025,C055,Rita Ibrahim,Male,West,Ibadan,Groceries,Coffee 500g,3,11,0%,Mobile Money,Ifeanyi Obi,33
+ORD00279,3/4/2025,C019,Musa Musa,Male,East,Aba,Beauty,Lipstick,3,14,10%,Mobile Money,Chidi Okafor,37.8
+ORD00502,3/11/2025,C076,Jide Okafor,Female,East,Aba,Beauty,Face Cream,3,22,0%,Card,Amina Bello,66
+ORD00612,3/16/2025,C091,Halima Okafor,Male,West,Ibadan,Beauty,Perfume,3,65,15%,Transfer,Amina Bello,165.75
+ORD00175,3/17/2025,C069,Tola Bello,Female,East,Aba,Electronics,Wireless Mouse,3,25,0%,Mobile Money,Tunde Adeyemi,75
+ORD00365,3/20/2025,C084,Ife Okafor,Female,West,Ibadan,Clothing,Jacket,3,95,0%,Transfer,Chidi Okafor,285
+ORD00594,3/20/2025,C011,Ola Nwosu,Male,West,Ibadan,Groceries,Cereal Box,3,5,20%,Mobile Money,Sola Ade,12
+ORD00020,3/21/2025,C115,Gbenga Okafor,Male,North,Kaduna,Groceries,Cooking Oil 3L,3,14,15%,Mobile Money,Ngozi Eze,35.7
+ORD00978,3/31/2025,C054,Dayo Eze,Male,South,Lagos,Groceries,Cereal Box,3,5,0%,Cash,Amina Bello,15
+ORD00130,4/5/2025,C098,Ife Balogun,Female,East,Aba,Clothing,Hoodie,3,40,20%,Cash,Chidi Okafor,96
+ORD00001,4/12/2025,C072,Ola Balogun,Male,North,Kaduna,Clothing,T-Shirt,3,15,20%,Transfer,Unknown,36
+ORD00277,4/13/2025,C015,Dayo Obi,Female,West,Abeokuta,Home & Kitchen,Cutlery Set,3,30,20%,Cash,Ifeanyi Obi,72
+ORD00404,4/13/2025,C044,Halima Eze,Male,East,Enugu,Groceries,Cereal Box,3,5,0%,Cash,Ngozi Eze,15
+ORD00159,4/23/2025,C071,Ife Obi,Male,East,Enugu,Beauty,Shampoo,3,9,10%,Cash,Tunde Adeyemi,24.3
+ORD00864,4/24/2025,C065,Bayo Adeyemi,Female,South,Port Harcourt,Groceries,Pasta Pack,3,3,0%,Mobile Money,Chidi Okafor,9
+ORD00133,4/28/2025,C018,Rita Eze,Male,West,Abeokuta,Electronics,USB-C Charger,3,18,20%,Mobile Money,Sola Ade,43.2
+ORD00468,4/30/2025,C049,Gbenga Nwosu,Unknown,West,Ibadan,Groceries,Rice 5kg,3,12,10%,Card,Ifeanyi Obi,32.4
+ORD00617,4/30/2025,C110,Rita Adeyemi,Unknown,East,Enugu,Groceries,Coffee 500g,3,11,0%,Card,Amina Bello,33
+ORD00206,5/4/2025,C029,Musa Lawal,Female,East,Aba,Clothing,Jeans,3,45,5%,Mobile Money,Ifeanyi Obi,128.25
+ORD00496,5/8/2025,C058,Rita Adeyemi,female,South,Port Harcourt,Beauty,Lipstick,3,14,0%,Card,Sola Ade,42
+ORD00500,5/8/2025,C065,Bayo Adeyemi,Female,South,Lagos,Electronics,Wireless Mouse,3,25,10%,Mobile Money,Sola Ade,67.5
+ORD00653,5/27/2025,C065,Bayo Adeyemi,Female,South,Unknown,Electronics,Headphones,3,85,0%,Mobile Money,Ifeanyi Obi,255
+ORD00162,6/14/2025,C065,Bayo Adeyemi,Unknown,South,Lagos,Electronics,Wireless Mouse,3,25,0%,Card,Tunde Adeyemi,75
+ORD00591,7/6/2025,C068,Musa Bello,Male,North,Kano,Electronics,USB-C Charger,3,18,0%,Card,Amina Bello,54
+ORD00942,7/8/2025,C012,Chika Nwosu,Female,East,Enugu,Electronics,Wireless Mouse,3,25,0%,Card,Tunde Adeyemi,75
+ORD00272,7/19/2025,C032,Funke Ibrahim,Male,East,Aba,Beauty,Perfume,3,65,0%,Mobile Money,Chidi Okafor,195
+ORD00280,7/22/2025,C063,Emeka Eze,Female,South,Port Harcourt,Beauty,Perfume,3,65,5%,Card,Chidi Okafor,185.25
+ORD00350,7/31/2025,C004,Chika Eze,Male,North,Kano,Home & Kitchen,Kettle,3,28,10%,Mobile Money,Sola Ade,75.6
+ORD00667,8/11/2025,C037,Jide Eze,Male,South,Lagos,Home & Kitchen,Kettle,3,28,10%,Card,Ifeanyi Obi,75.6
+ORD00537,8/13/2025,C045,Ada Lawal,Male,South,Port Harcourt,Beauty,Perfume,3,65,20%,Transfer,Tunde Adeyemi,156
+ORD00078,8/24/2025,C048,Queen Eze,Unknown,West,Ibadan,Beauty,Lipstick,3,14,5%,Mobile Money,Sola Ade,39.9
+ORD00570,9/5/2025,C094,Musa Adeyemi,Female,South,Lagos,Groceries,Pasta Pack,3,3,0%,Card,Tunde Adeyemi,9
+ORD00152,9/11/2025,C050,Halima Ibrahim,Female,South,Port Harcourt,Beauty,Face Cream,3,22,15%,Transfer,Tunde Adeyemi,56.1
+ORD00627,9/18/2025,C068,Musa Bello,Male,North,Kaduna,Groceries,Cereal Box,3,5,5%,Card,Unknown,14.25
+ORD00483,9/20/2025,C065,Bayo Adeyemi,Female,South,Lagos,Electronics,Bluetooth Speaker,3,60,20%,Mobile Money,Chidi Okafor,144
+ORD00763,9/25/2025,C037,Jide Eze,Male,South,Port Harcourt,Groceries,Cooking Oil 3L,3,14,15%,Transfer,Chidi Okafor,35.7
+ORD00014,9/28/2025,C032,Funke Ibrahim,Male,East,Enugu,Clothing,T-Shirt,3,15,0%,Mobile Money,Ifeanyi Obi,45
+ORD00142,10/8/2025,C023,Musa Ibrahim,Male,East,Enugu,Groceries,Coffee 500g,3,11,20%,Cash,Ifeanyi Obi,26.4
+ORD00469,10/11/2025,C051,Dayo Bello,Female,East,Aba,Beauty,Shampoo,3,9,0%,Cash,Sola Ade,27
+ORD00848,10/18/2025,C089,Bayo Balogun,Male,South,Port Harcourt,Electronics,Wireless Mouse,3,25,15%,Card,Amina Bello,63.75
+ORD00425,10/26/2025,C089,Bayo Balogun,Male,South,Lagos,Groceries,Coffee 500g,3,11,0%,Cash,Chidi Okafor,33
+ORD00304,10/27/2025,C073,Ola Lawal,Male,North,Kaduna,Electronics,Smart Watch,3,150,5%,Card,Ifeanyi Obi,427.5
+ORD00484,11/6/2025,C023,Musa Ibrahim,Male,East,Unknown,Beauty,Body Lotion,3,12,15%,Transfer,Amina Bello,30.6
+ORD00628,11/6/2025,C117,Nneka Lawal,Male,West,Ibadan,Home & Kitchen,Kettle,3,28,0%,Card,Ifeanyi Obi,84
+ORD00635,11/7/2025,C021,Musa Musa,Male,South,Port Harcourt,Home & Kitchen,Kettle,3,28,5%,Cash,Amina Bello,79.8
+ORD00331,11/9/2025,C073,Ola Lawal,Male,North,Kaduna,Electronics,Headphones,3,85,0%,Transfer,Tunde Adeyemi,255
+ORD00056,11/10/2025,C117,Nneka Lawal,Male,West,Ibadan,Groceries,Coffee 500g,3,11,5%,Card,Sola Ade,31.35
+ORD00768,11/13/2025,C115,Gbenga Okafor,Male,North,Kaduna,Home & Kitchen,Kettle,3,28,20%,Transfer,Ifeanyi Obi,67.2
+ORD00316,11/13/2025,C078,Dayo Okafor,Female,North,Kano,Electronics,USB-C Charger,3,18,0%,Card,Ifeanyi Obi,54
+ORD00445,11/19/2025,C080,Jide Lawal,Male,East,Enugu,Home & Kitchen,Cutlery Set,3,30,15%,Transfer,Ifeanyi Obi,76.5
+ORD00194,11/28/2025,C092,Ada Okafor,Female,West,Ibadan,Groceries,Rice 5kg,3,12,0%,Card,Ifeanyi Obi,36
+ORD00463,12/3/2025,C107,Kemi Obi,Female,South,Port Harcourt,Groceries,Rice 5kg,3,12,0%,Transfer,Unknown,36
+ORD00799,12/15/2025,C109,Tola Lawal,Female,West,Ibadan,Groceries,Pasta Pack,3,3,5%,Card,Tunde Adeyemi,8.55
+ORD00049,12/27/2025,C004,Chika Eze,Male,North,Kano,Beauty,Perfume,3,65,0%,Mobile Money,Amina Bello,195
+ORD00250,12/29/2025,C035,Lola Okafor,Male,East,Aba,Clothing,Sneakers,3,70,15%,Transfer,Tunde Adeyemi,178.5
+ORD00274,1/5/2024,C076,Jide Okafor,Female,East,Aba,Groceries,Coffee 500g,4,11,0%,Cash,Sola Ade,44
+ORD00959,1/10/2024,C048,Queen Eze,Female,West,Ibadan,Clothing,Sneakers,4,70,15%,Transfer,Ifeanyi Obi,238
+ORD00877,1/22/2024,C031,Kemi Bello,Female,West,Abeokuta,Groceries,Rice 5kg,4,12,0%,Mobile Money,Tunde Adeyemi,48
+ORD00243,2/13/2024,C110,Null,Female,East,Aba,Electronics,Smart Watch,4,150,0%,Transfer,Amina Bello,600
+ORD00231,2/16/2024,C048,Queen Eze,male,West,Ibadan,Home & Kitchen,Bedsheet Set,4,48,15%,Cash,Tunde Adeyemi,163.2
+ORD00732,2/24/2024,C099,Ada Bello,Female,South,Lagos,Clothing,Hoodie,4,40,0%,Cash,Ngozi Eze,160
+ORD00819,2/27/2024,C046,Ada Bello,Male,South,Lagos,Groceries,Pasta Pack,4,3,0%,Transfer,Sola Ade,12
+ORD00006,3/4/2024,C070,Ife Eze,Female,South,Port Harcourt,Groceries,Coffee 500g,4,11,20%,Mobile Money,Sola Ade,35.2
+ORD00774,3/30/2024,C040,Peter Nwosu,Male,East,Aba,Groceries,Cereal Box,4,5,15%,Mobile Money,Ngozi Eze,17
+ORD00077,4/9/2024,C039,Chika Nwosu,Male,South,Lagos,Groceries,Rice 5kg,4,12,10%,Mobile Money,Ngozi Eze,43.2
+ORD00508,4/12/2024,C030,Null,Male,East,Aba,Groceries,Cooking Oil 3L,4,14,10%,Transfer,Sola Ade,50.4
+ORD00659,4/14/2024,C080,Jide Lawal,Male,East,Aba,Beauty,Body Lotion,4,12,10%,Transfer,Unknown,43.2
+ORD00328,4/16/2024,C098,Ife Balogun,Female,East,Enugu,Groceries,Pasta Pack,4,3,10%,Mobile Money,Ngozi Eze,10.8
+ORD00563,4/25/2024,C047,Chika Adeyemi,Female,North,Kaduna,Electronics,Bluetooth Speaker,4,60,15%,Transfer,Unknown,204
+ORD00261,4/26/2024,C036,Peter Adeyemi,Male,East,Enugu,Groceries,Pasta Pack,4,3,10%,Cash,Ifeanyi Obi,10.8
+ORD00209,4/29/2024,C042,Rita Eze,Female,West,Abeokuta,Beauty,Lipstick,4,14,15%,Card,Sola Ade,47.6
+ORD00082,5/8/2024,C101,Tola Obi,Female,East,Enugu,Home & Kitchen,Air Fryer,4,90,0%,Card,Chidi Okafor,360
+ORD00215,5/10/2024,C069,Tola Bello,Female,East,Enugu,Groceries,Cereal Box,4,5,20%,Cash,Tunde Adeyemi,16
+ORD00991,5/13/2024,C009,Chika Obi,Unknown,East,Aba,Electronics,Bluetooth Speaker,4,60,0%,Transfer,Tunde Adeyemi,240
+ORD00738,5/28/2024,C063,Emeka Eze,Female,South,Port Harcourt,Electronics,Headphones,4,85,10%,Card,Ngozi Eze,306
+ORD00396,6/2/2024,C084,Ife Okafor,Female,West,Abeokuta,Home & Kitchen,Air Fryer,4,90,0%,Transfer,Ifeanyi Obi,360
+ORD00036,6/9/2024,C028,Nneka Lawal,Female,West,Ibadan,Home & Kitchen,Blender,4,55,0%,Card,Amina Bello,220
+ORD00490,6/18/2024,C113,Funke Bello,Female,East,Aba,Clothing,Sneakers,4,70,0%,Card,Chidi Okafor,280
+ORD00417,7/22/2024,C015,Null,Female,West,Abeokuta,Electronics,Headphones,4,85,20%,Card,Tunde Adeyemi,272
+ORD00856,7/27/2024,C064,Bayo Lawal,Male,East,Aba,Electronics,Bluetooth Speaker,4,60,20%,Transfer,Ifeanyi Obi,192
+ORD00267,8/15/2024,C002,Halima Okafor,Female,North,Kaduna,Electronics,USB-C Charger,4,18,5%,Mobile Money,Ngozi Eze,68.4
+ORD00219,8/27/2024,C006,Ola Lawal,Female,North,Unknown,Groceries,Coffee 500g,4,11,20%,Card,Sola Ade,35.2
+ORD00348,9/10/2024,C030,Rita Adeyemi,Male,East,Enugu,Clothing,T-Shirt,4,15,0%,Card,Sola Ade,60
+ORD00393,9/15/2024,C110,Rita Adeyemi,Female,East,Aba,Home & Kitchen,Bedsheet Set,4,48,5%,Mobile Money,Sola Ade,182.4
+ORD00134,9/19/2024,C001,Dayo Adeyemi,Female,South,Lagos,Electronics,Wireless Mouse,4,25,20%,Mobile Money,Amina Bello,80
+ORD00920,9/21/2024,C114,Chika Eze,Female,South,Port Harcourt,Beauty,Body Lotion,4,12,20%,Mobile Money,Sola Ade,38.4
+ORD00523,9/28/2024,C026,Emeka Nwosu,Female,North,Kano,Clothing,Jeans,4,45,0%,Card,Sola Ade,180
+ORD00954,10/6/2024,C044,Halima Eze,Male,East,Aba,Home & Kitchen,Bedsheet Set,4,48,15%,Transfer,Chidi Okafor,163.2
+ORD00199,10/6/2024,C109,Null,Female,West,Ibadan,Beauty,Lipstick,4,14,20%,Transfer,Chidi Okafor,44.8
+ORD00143,10/27/2024,C100,Seun Musa,Male,North,Kano,Groceries,Rice 5kg,4,12,0%,Cash,Tunde Adeyemi,48
+ORD00188,11/1/2024,C032,Funke Ibrahim,Male,East,Aba,Home & Kitchen,Kettle,4,28,0%,Card,Ifeanyi Obi,112
+ORD00408,11/25/2024,C026,Emeka Nwosu,Unknown,North,Kano,Home & Kitchen,Blender,4,55,0%,Card,Chidi Okafor,220
+ORD00021,11/26/2024,C056,Unknown,Female,South,Lagos,Beauty,Shampoo,4,9,20%,Transfer,Ngozi Eze,28.8
+ORD00352,12/5/2024,C068,Musa Bello,Male,North,Kano,Groceries,Rice 5kg,4,12,20%,Transfer,Ifeanyi Obi,38.4
+ORD00109,12/13/2024,C011,Ola Nwosu,Male,West,Ibadan,Groceries,Pasta Pack,4,3,0%,Card,Sola Ade,12
+ORD00988,12/13/2024,C029,Musa Lawal,female,East,Enugu,Home & Kitchen,Air Fryer,4,90,0%,Cash,Chidi Okafor,360
+ORD00457,12/23/2024,C069,Unknown,Female,East,Aba,Groceries,Rice 5kg,4,12,0%,Transfer,Tunde Adeyemi,48
+ORD00013,12/24/2024,C096,Halima Eze,Male,South,Lagos,Beauty,Face Cream,4,22,15%,Cash,Amina Bello,74.8
+ORD00342,12/28/2024,C049,Gbenga Nwosu,Male,West,Abeokuta,Groceries,Cooking Oil 3L,4,14,0%,Transfer,Ngozi Eze,56
+ORD00334,1/1/2025,C053,Dayo Adeyemi,Female,East,Aba,Electronics,Smart Watch,4,150,5%,Mobile Money,Tunde Adeyemi,570
+ORD00411,1/2/2025,C018,Rita Eze,Male,West,Abeokuta,Home & Kitchen,Bedsheet Set,4,48,0%,Cash,Chidi Okafor,192
+ORD00912,1/4/2025,C035,Lola Okafor,Male,East,Aba,Home & Kitchen,Bedsheet Set,4,48,0%,Card,Chidi Okafor,192
+ORD00806,1/7/2025,C119,Ada Bello,Female,South,Lagos,Clothing,T-Shirt,4,15,0%,Mobile Money,Amina Bello,60
+ORD00551,1/17/2025,C030,Rita Adeyemi,Male,East,Aba,Electronics,Smart Watch,4,150,5%,Cash,Unknown,570
+ORD00923,1/21/2025,C037,Jide Eze,Male,South,Port Harcourt,Beauty,Perfume,4,65,0%,Card,Tunde Adeyemi,260
+ORD00526,2/11/2025,C098,Ife Balogun,Female,East,Enugu,Beauty,Shampoo,4,9,20%,Cash,Sola Ade,28.8
+ORD00833,2/19/2025,C088,Emeka Adeyemi,Female,East,Enugu,Beauty,Perfume,4,65,0%,Card,Amina Bello,260
+ORD00618,2/26/2025,C053,Dayo Adeyemi,Female,East,Enugu,Electronics,USB-C Charger,4,18,15%,Card,Amina Bello,61.2
+ORD00034,3/2/2025,C032,Funke Ibrahim,Male,East,Aba,Electronics,Smart Watch,4,150,20%,Mobile Money,Ngozi Eze,480
+ORD00857,3/17/2025,C064,Bayo Lawal,Male,East,Enugu,Groceries,Cooking Oil 3L,4,14,10%,Transfer,Ifeanyi Obi,50.4
+ORD00726,3/25/2025,C048,Queen Eze,Unknown,West,Ibadan,Beauty,Perfume,4,65,10%,Card,Amina Bello,234
+ORD00560,3/29/2025,C099,Ada Bello,Female,South,Lagos,Clothing,Sneakers,4,70,15%,Card,Ngozi Eze,238
+ORD00859,4/6/2025,C034,Queen Lawal,Male,South,Unknown,Clothing,Jacket,4,95,0%,Cash,Amina Bello,380
+ORD00439,4/13/2025,C120,Funke Nwosu,Female,North,Kaduna,Groceries,Cooking Oil 3L,4,14,15%,Unknown,Ngozi Eze,47.6
+ORD00240,4/15/2025,C011,Ola Nwosu,Male,West,Ibadan,Home & Kitchen,Bedsheet Set,4,48,15%,Transfer,Unknown,163.2
+ORD00701,4/17/2025,C033,Queen Okafor,Male,East,Enugu,Beauty,Lipstick,4,14,15%,Transfer,Ifeanyi Obi,47.6
+ORD00811,4/22/2025,C085,Rita Adeyemi,Male,North,Kaduna,Beauty,Lipstick,4,14,0%,Mobile Money,Sola Ade,56
+ORD00925,5/2/2025,C008,Emeka Eze,Female,North,Kano,Groceries,Cooking Oil 3L,4,14,5%,Transfer,Ifeanyi Obi,53.2
+ORD00228,5/5/2025,C028,Nneka Lawal,Male,West,Ibadan,Clothing,T-Shirt,4,15,15%,Card,Chidi Okafor,51
+ORD00567,5/14/2025,C069,Tola Bello,Male,East,Aba,Electronics,Bluetooth Speaker,4,60,0%,Mobile Money,Ifeanyi Obi,240
+ORD00248,5/17/2025,C082,Bayo Bello,Female,East,Aba,Home & Kitchen,Bedsheet Set,4,48,0%,Mobile Money,Chidi Okafor,192
+ORD00961,5/19/2025,C047,Chika Adeyemi,Female,North,Kano,Electronics,USB-C Charger,4,18,0%,Mobile Money,Amina Bello,72
+ORD00631,5/20/2025,C104,Nneka Adeyemi,Female,East,Aba,Electronics,Smart Watch,4,150,0%,Mobile Money,Ngozi Eze,600
+ORD00110,6/6/2025,C082,Bayo Bello,Female,East,Aba,Electronics,Smart Watch,4,150,20%,Transfer,Ifeanyi Obi,480
+ORD00800,6/10/2025,C049,Gbenga Nwosu,Male,West,Ibadan,Groceries,Cooking Oil 3L,4,14,5%,Transfer,Amina Bello,53.2
+ORD00099,6/27/2025,C019,Musa Musa,Male,East,Aba,Electronics,Wireless Mouse,4,25,5%,Mobile Money,Tunde Adeyemi,95
+ORD00824,7/2/2025,C026,Emeka Nwosu,Unknown,North,Kaduna,Groceries,Rice 5kg,4,12,0%,Cash,Tunde Adeyemi,48
+ORD00713,7/7/2025,C056,Funke Musa,Female,South,Port Harcourt,Groceries,Rice 5kg,4,12,0%,Mobile Money,Amina Bello,48
+ORD00008,7/13/2025,C110,Rita Adeyemi,Female,East,Enugu,Groceries,Cereal Box,4,5,5%,Transfer,Unknown,19
+ORD00871,7/30/2025,C096,Halima Eze,Male,South,Lagos,Beauty,Shampoo,4,9,10%,Card,Ngozi Eze,32.4
+ORD00176,8/6/2025,C006,Ola Lawal,Female,North,Kaduna,Groceries,Rice 5kg,4,12,0%,Cash,Ngozi Eze,48
+ORD00938,8/6/2025,C070,Ife Eze,Female,South,Port Harcourt,Beauty,Face Cream,4,22,20%,Unknown,Amina Bello,70.4
+ORD00116,8/8/2025,C071,Ife Obi,Male,East,Aba,Electronics,Headphones,4,85,0%,Mobile Money,Amina Bello,340
+ORD00720,8/16/2025,C112,Ola Ibrahim,Male,West,Ibadan,Beauty,Perfume,4,65,0%,Mobile Money,Ngozi Eze,260
+ORD00514,8/23/2025,C046,Ada Bello,Male,South,Lagos,Groceries,Coffee 500g,4,11,10%,Cash,Amina Bello,39.6
+ORD00977,8/30/2025,C002,Halima Okafor,Male,North,Kano,Beauty,Face Cream,4,22,10%,Transfer,Tunde Adeyemi,79.2
+ORD00343,9/20/2025,C114,Chika Eze,Female,South,Port Harcourt,Clothing,T-Shirt,4,15,15%,Mobile Money,Ngozi Eze,51
+ORD00723,9/22/2025,C015,Dayo Obi,Female,West,Ibadan,Groceries,Cereal Box,4,5,0%,Mobile Money,Tunde Adeyemi,20
+ORD00257,9/23/2025,C081,Unknown,Female,East,Enugu,Groceries,Cereal Box,4,5,5%,Card,Tunde Adeyemi,19
+ORD00063,9/26/2025,C011,Unknown,Male,West,Ibadan,Beauty,Lipstick,4,14,5%,Card,Ngozi Eze,53.2
+ORD00669,9/27/2025,C076,Jide Okafor,Female,East,Enugu,Groceries,Cooking Oil 3L,4,14,10%,Mobile Money,Ngozi Eze,50.4
+ORD00853,10/3/2025,C119,Ada Bello,Female,South,Port Harcourt,Beauty,Body Lotion,4,12,0%,Card,Tunde Adeyemi,48
+ORD00949,10/13/2025,C053,Dayo Adeyemi,Female,East,Enugu,Groceries,Rice 5kg,4,12,20%,Transfer,Sola Ade,38.4
+ORD00069,10/13/2025,C078,Dayo Okafor,Female,North,Kaduna,Home & Kitchen,Air Fryer,4,90,10%,Card,Ifeanyi Obi,324
+ORD00193,10/15/2025,C007,Funke Obi,Female,East,Enugu,Beauty,Perfume,4,65,0%,Cash,Tunde Adeyemi,260
+ORD00643,10/17/2025,C072,Ola Balogun,male,North,Kaduna,Clothing,T-Shirt,4,15,15%,Transfer,Amina Bello,51
+ORD00459,10/19/2025,C045,Ada Lawal,Male,South,Port Harcourt,Groceries,Cooking Oil 3L,4,14,0%,Mobile Money,Amina Bello,56
+ORD00390,10/24/2025,C100,Seun Musa,Male,North,Kano,Clothing,Jeans,4,45,15%,Transfer,Ifeanyi Obi,153
+ORD00892,10/27/2025,C027,Bayo Bello,Male,South,Lagos,Groceries,Cooking Oil 3L,4,14,5%,Transfer,Tunde Adeyemi,53.2
+ORD00362,10/28/2025,C107,Kemi Obi,Female,South,Port Harcourt,Groceries,Cereal Box,4,5,0%,Cash,Amina Bello,20
+ORD00166,10/28/2025,C006,Ola Lawal,Female,North,Kaduna,Beauty,Shampoo,4,9,20%,Card,Ngozi Eze,28.8
+ORD00195,10/28/2025,C120,Funke Nwosu,Female,North,Kaduna,Groceries,Coffee 500g,4,11,20%,Unknown,Tunde Adeyemi,35.2
+ORD00595,10/29/2025,C026,Emeka Nwosu,Unknown,North,Unknown,Groceries,Coffee 500g,4,11,10%,Card,Amina Bello,39.6
+ORD00196,10/29/2025,C083,Bayo Adeyemi,Female,South,Lagos,Electronics,Wireless Mouse,4,25,10%,Card,Ngozi Eze,90
+ORD00436,11/5/2025,C058,Rita Adeyemi,Male,South,Port Harcourt,Electronics,Wireless Mouse,4,25,0%,Transfer,Ifeanyi Obi,100
+ORD00207,11/11/2025,C071,Ife Obi,Male,East,Enugu,Groceries,Cereal Box,4,5,20%,Cash,Sola Ade,16
+ORD00561,11/12/2025,C095,Gbenga Ibrahim,Female,East,Aba,Electronics,Smart Watch,4,150,5%,Transfer,Tunde Adeyemi,570
+ORD00611,12/1/2025,C018,Rita Eze,Male,West,Ibadan,Beauty,Body Lotion,4,12,20%,Unknown,Ifeanyi Obi,38.4
+ORD00984,12/10/2025,C118,Peter Obi,Female,South,Lagos,Electronics,Bluetooth Speaker,4,60,5%,Card,Ngozi Eze,228
+ORD00638,12/13/2025,C053,Dayo Adeyemi,Female,East,Enugu,Beauty,Perfume,4,65,10%,Cash,Sola Ade,234
+ORD00428,12/22/2025,C034,Queen Lawal,Male,South,Port Harcourt,Home & Kitchen,Blender,4,55,15%,Cash,Ngozi Eze,187
+ORD00005,12/24/2025,C030,Rita Adeyemi,Unknown,East,Aba,Groceries,Cooking Oil 3L,4,14,0%,Mobile Money,Tunde Adeyemi,56
+ORD00083,1/3/2024,C043,Lola Ibrahim,Female,North,Kano,Clothing,Jacket,5,95,20%,Card,Sola Ade,380
+ORD00311,1/15/2024,C003,Seun Obi,Male,North,Kano,Beauty,Face Cream,5,22,0%,Cash,Ngozi Eze,110
+ORD00939,1/20/2024,C085,Rita Adeyemi,Unknown,North,Kano,Beauty,Perfume,5,65,20%,Card,Ifeanyi Obi,260
+ORD00615,1/27/2024,C014,Halima Musa,Male,South,Lagos,Clothing,Jeans,5,45,10%,Card,Chidi Okafor,202.5
+ORD00584,2/5/2024,C058,Rita Adeyemi,Male,South,Lagos,Groceries,Rice 5kg,5,12,10%,Card,Tunde Adeyemi,54
+ORD00455,2/22/2024,C119,Ada Bello,Female,South,Port Harcourt,Home & Kitchen,Kettle,5,28,5%,Cash,Ifeanyi Obi,133
+ORD00032,2/22/2024,C057,Chika Ibrahim,Male,North,Kaduna,Home & Kitchen,Air Fryer,5,90,20%,Cash,Amina Bello,360
+ORD00944,2/29/2024,C042,Rita Eze,Female,West,Ibadan,Clothing,T-Shirt,5,15,5%,Mobile Money,Chidi Okafor,71.25
+ORD00485,3/5/2024,C029,Musa Lawal,Female,East,Enugu,Groceries,Cooking Oil 3L,5,14,0%,Cash,Ifeanyi Obi,70
+ORD00898,3/6/2024,C074,Rita Eze,Female,South,Port Harcourt,Home & Kitchen,Kettle,5,28,15%,Mobile Money,Amina Bello,119
+ORD00578,3/13/2024,C035,Lola Okafor,Male,East,Enugu,Beauty,Face Cream,5,22,0%,Card,Unknown,110
+ORD00114,3/16/2024,C008,Emeka Eze,Female,North,Kaduna,Home & Kitchen,Kettle,5,28,5%,Cash,Amina Bello,133
+ORD00245,3/19/2024,C076,Jide Okafor,Unknown,East,Enugu,Clothing,Sneakers,5,70,0%,Mobile Money,Ifeanyi Obi,350
+ORD00479,3/24/2024,C014,Halima Musa,Male,South,Lagos,Clothing,Jacket,5,95,20%,Card,Tunde Adeyemi,380
+ORD00249,3/28/2024,C088,Emeka Adeyemi,Female,East,Enugu,Beauty,Lipstick,5,14,20%,Cash,Amina Bello,56
+ORD00730,3/31/2024,C024,Emeka Eze,Female,West,Abeokuta,Groceries,Cereal Box,5,5,0%,Mobile Money,Sola Ade,25
+ORD00960,4/2/2024,C118,Peter Obi,Male,South,Lagos,Home & Kitchen,Air Fryer,5,90,20%,Card,Ngozi Eze,360
+ORD00434,4/3/2024,C072,Ola Balogun,Male,North,Kano,Beauty,Face Cream,5,22,10%,Mobile Money,Tunde Adeyemi,99
+ORD00532,4/12/2024,C017,Gbenga Musa,Male,South,Lagos,Beauty,Perfume,5,65,20%,Mobile Money,Ngozi Eze,260
+ORD00438,4/19/2024,C064,Bayo Lawal,Male,East,Enugu,Clothing,Sneakers,5,70,10%,Card,Amina Bello,315
+ORD00285,4/26/2024,C066,Bayo Nwosu,Male,South,Port Harcourt,Electronics,Smart Watch,5,150,20%,Cash,Ifeanyi Obi,600
+ORD00781,5/2/2024,C083,Bayo Adeyemi,Female,South,Lagos,Clothing,T-Shirt,5,15,5%,Transfer,Sola Ade,71.25
+ORD00725,5/3/2024,C023,Musa Ibrahim,Male,East,Aba,Home & Kitchen,Blender,5,55,0%,Card,Unknown,275
+ORD00164,5/8/2024,C082,Bayo Bello,Female,East,Enugu,Beauty,Shampoo,5,9,10%,Card,Sola Ade,40.5
+ORD00963,5/10/2024,C076,Jide Okafor,Female,East,Enugu,Clothing,T-Shirt,5,15,10%,Transfer,Chidi Okafor,67.5
+ORD00953,5/23/2024,C012,Chika Nwosu,Female,East,Enugu,Groceries,Rice 5kg,5,12,5%,Unknown,Ifeanyi Obi,57
+ORD00137,5/27/2024,C066,Bayo Nwosu,Male,South,Lagos,Beauty,Perfume,5,65,5%,Transfer,Chidi Okafor,308.75
+ORD00313,6/5/2024,C069,Tola Bello,Female,East,Aba,Beauty,Body Lotion,5,12,0%,Cash,Sola Ade,60
+ORD00680,6/6/2024,C050,Halima Ibrahim,female,South,Lagos,Home & Kitchen,Bedsheet Set,5,48,20%,Unknown,Amina Bello,192
+ORD00573,6/6/2024,C068,Musa Bello,Male,North,Kaduna,Groceries,Cereal Box,5,5,0%,Transfer,Amina Bello,25
+ORD00335,6/10/2024,C110,Rita Adeyemi,Female,East,Enugu,Electronics,Wireless Mouse,5,25,20%,Card,Tunde Adeyemi,100
+ORD00766,6/15/2024,C048,Queen Eze,Female,West,Ibadan,Groceries,Cereal Box,5,5,0%,Mobile Money,Ngozi Eze,25
+ORD00085,6/27/2024,C076,Jide Okafor,Female,East,Enugu,Home & Kitchen,Blender,5,55,0%,Mobile Money,Sola Ade,275
+ORD00464,7/1/2024,C012,Chika Nwosu,Female,East,Enugu,Electronics,Wireless Mouse,5,25,10%,Card,Tunde Adeyemi,112.5
+ORD00559,7/15/2024,C070,Ife Eze,Female,South,Port Harcourt,Groceries,Cooking Oil 3L,5,14,20%,Cash,Amina Bello,56
+ORD00239,7/15/2024,C068,Musa Bello,Male,North,Kaduna,Clothing,Jeans,5,45,20%,Card,Ngozi Eze,180
+ORD00512,7/25/2024,C064,Bayo Lawal,female,East,Enugu,Groceries,Rice 5kg,5,12,0%,Card,Sola Ade,60
+ORD00997,8/11/2024,C111,Gbenga Obi,Female,West,Abeokuta,Clothing,Sneakers,5,70,5%,Cash,Tunde Adeyemi,332.5
+ORD00552,8/13/2024,C021,Musa Musa,Male,South,Port Harcourt,Groceries,Coffee 500g,5,11,0%,Card,Sola Ade,55
+ORD00684,8/30/2024,C001,Dayo Adeyemi,Female,South,Port Harcourt,Beauty,Lipstick,5,14,5%,Transfer,Unknown,66.5
+ORD00278,9/1/2024,C018,Rita Eze,Male,West,Ibadan,Home & Kitchen,Blender,5,55,0%,Transfer,Ifeanyi Obi,275
+ORD00606,9/10/2024,C119,Ada Bello,Female,South,Port Harcourt,Electronics,Wireless Mouse,5,25,0%,Mobile Money,Ifeanyi Obi,125
+ORD00392,9/15/2024,C103,Seun Eze,Unknown,North,Kaduna,Electronics,Bluetooth Speaker,5,60,15%,Mobile Money,Ngozi Eze,255
+ORD00104,9/18/2024,C039,Chika Nwosu,Male,South,Lagos,Clothing,Jeans,5,45,0%,Cash,Unknown,225
+ORD00835,9/21/2024,C035,Lola Okafor,Male,East,Enugu,Clothing,T-Shirt,5,15,15%,Cash,Ifeanyi Obi,63.75
+ORD00807,10/12/2024,C030,Rita Adeyemi,Male,East,Aba,Groceries,Coffee 500g,5,11,20%,Transfer,Ngozi Eze,44
+ORD00553,10/18/2024,C098,Ife Balogun,Female,East,Unknown,Beauty,Shampoo,5,9,5%,Cash,Chidi Okafor,42.75
+ORD00095,10/21/2024,C112,Ola Ibrahim,Male,West,Ibadan,Groceries,Rice 5kg,5,12,0%,Card,Chidi Okafor,60
+ORD00467,10/23/2024,C119,Ada Bello,Female,South,Lagos,Beauty,Face Cream,5,22,10%,Transfer,Ngozi Eze,99
+ORD00785,10/23/2024,C117,Nneka Lawal,Male,West,Ibadan,Home & Kitchen,Blender,5,55,10%,Transfer,Ifeanyi Obi,247.5
+ORD00157,10/24/2024,C009,Chika Obi,Male,East,Enugu,Beauty,Body Lotion,5,12,20%,Card,Tunde Adeyemi,48
+ORD00397,10/29/2024,C018,Rita Eze,Male,West,Abeokuta,Electronics,Headphones,5,85,5%,Mobile Money,Ifeanyi Obi,403.75
+ORD00221,11/3/2024,C067,Chika Lawal,Male,South,Lagos,Clothing,Sneakers,5,70,0%,Mobile Money,Sola Ade,350
+ORD00540,11/20/2024,C044,Halima Eze,Male,East,Aba,Clothing,Hoodie,5,40,15%,Mobile Money,Tunde Adeyemi,170
+ORD01000,11/20/2024,C053,Dayo Adeyemi,Female,East,Enugu,Home & Kitchen,Bedsheet Set,5,48,5%,Card,Ngozi Eze,228
+ORD00714,12/7/2024,C073,Ola Lawal,Male,North,Unknown,Beauty,Shampoo,5,9,5%,Cash,Tunde Adeyemi,42.75
+ORD00317,12/21/2024,C002,Halima Okafor,Male,North,Unknown,Clothing,Sneakers,5,70,0%,Card,Ifeanyi Obi,350
+ORD00289,12/25/2024,C104,Nneka Adeyemi,Male,East,Enugu,Electronics,Smart Watch,5,150,10%,Transfer,Ifeanyi Obi,675
+ORD00023,12/29/2024,C024,Emeka Eze,Female,West,Abeokuta,Groceries,Cooking Oil 3L,5,14,0%,Transfer,Sola Ade,70
+ORD00536,1/3/2025,C043,Lola Ibrahim,Female,North,Kano,Home & Kitchen,Cutlery Set,5,30,0%,Mobile Money,Amina Bello,150
+ORD00299,2/9/2025,C048,Queen Eze,Female,West,Ibadan,Clothing,T-Shirt,5,15,15%,Mobile Money,Ifeanyi Obi,63.75
+ORD00211,2/9/2025,C104,Nneka Adeyemi,Male,East,Enugu,Home & Kitchen,Blender,5,55,20%,Cash,Sola Ade,220
+ORD00511,2/14/2025,C078,Dayo Okafor,Female,North,Kano,Electronics,Headphones,5,85,15%,Card,Ifeanyi Obi,361.25
+ORD00840,2/22/2025,C028,Nneka Lawal,Male,West,Ibadan,Home & Kitchen,Bedsheet Set,5,48,20%,Mobile Money,Sola Ade,192
+ORD00503,2/22/2025,C037,Jide Eze,Male,South,Lagos,Beauty,Body Lotion,5,12,0%,Cash,Sola Ade,60
+ORD00832,2/26/2025,C111,Gbenga Obi,Female,West,Abeokuta,Electronics,Bluetooth Speaker,5,60,20%,Card,Tunde Adeyemi,240
+ORD00232,3/3/2025,C071,Ife Obi,Male,East,Enugu,Beauty,Body Lotion,5,12,0%,Transfer,Chidi Okafor,60
+ORD00012,3/7/2025,C098,Ife Balogun,Female,East,Enugu,Groceries,Pasta Pack,5,3,20%,Mobile Money,Amina Bello,12
+ORD00505,3/12/2025,C047,Chika Adeyemi,Female,North,Kaduna,Electronics,Bluetooth Speaker,5,60,0%,Transfer,Sola Ade,300
+ORD00191,3/28/2025,C037,Jide Eze,Male,South,Port Harcourt,Electronics,USB-C Charger,5,18,15%,Card,Chidi Okafor,76.5
+ORD00874,4/9/2025,C011,Ola Nwosu,Male,West,Ibadan,Groceries,Coffee 500g,5,11,10%,Transfer,Amina Bello,49.5
+ORD00715,4/15/2025,C069,Tola Bello,Female,East,Enugu,Home & Kitchen,Blender,5,55,15%,Card,Sola Ade,233.75
+ORD00015,4/21/2025,C015,Dayo Obi,Female,West,Abeokuta,Beauty,Perfume,5,65,20%,Card,Sola Ade,260
+ORD00868,4/26/2025,C030,Rita Adeyemi,Female,East,Aba,Clothing,T-Shirt,5,15,0%,Mobile Money,Amina Bello,75
+ORD00037,4/26/2025,C053,Dayo Adeyemi,Female,East,Enugu,Groceries,Cereal Box,5,5,0%,Transfer,Ifeanyi Obi,25
+ORD00182,4/30/2025,C040,Peter Nwosu,Male,East,Enugu,Electronics,Smart Watch,5,150,15%,Cash,Sola Ade,637.5
+ORD00933,5/7/2025,C112,Ola Ibrahim,Male,West,Abeokuta,Electronics,Headphones,5,85,10%,Transfer,Ngozi Eze,382.5
+ORD00808,5/11/2025,C086,Emeka Nwosu,Male,East,Aba,Beauty,Lipstick,5,14,0%,Unknown,Amina Bello,70
+ORD00517,5/30/2025,C014,Halima Musa,Male,South,Lagos,Beauty,Face Cream,5,22,0%,Unknown,Sola Ade,110
+ORD00952,6/6/2025,C108,Gbenga Obi,Female,South,Lagos,Clothing,Jacket,5,95,0%,Cash,Tunde Adeyemi,475
+ORD00293,6/11/2025,C010,Lola Lawal,Female,North,Kaduna,Electronics,Headphones,5,85,15%,Mobile Money,Ngozi Eze,361.25
+ORD00163,6/15/2025,C120,Funke Nwosu,Female,North,Kano,Clothing,Hoodie,5,40,20%,Transfer,Chidi Okafor,160
+ORD00284,7/4/2025,C005,Rita Eze,male,South,Port Harcourt,Home & Kitchen,Air Fryer,5,90,0%,Mobile Money,Sola Ade,450
+ORD00546,7/7/2025,C111,Gbenga Obi,Male,West,Abeokuta,Groceries,Coffee 500g,5,11,10%,Card,Ifeanyi Obi,49.5
+ORD00601,7/13/2025,C069,Tola Bello,Female,East,Aba,Clothing,Jeans,5,45,10%,Card,Ifeanyi Obi,202.5
+ORD00307,7/20/2025,C036,Peter Adeyemi,Male,East,Enugu,Electronics,Bluetooth Speaker,5,60,20%,Transfer,Chidi Okafor,240
+ORD00192,7/29/2025,C106,Dayo Musa,Female,West,Ibadan,Beauty,Shampoo,5,9,0%,Card,Chidi Okafor,45
+ORD00292,8/14/2025,C051,Dayo Bello,Female,East,Aba,Groceries,Cooking Oil 3L,5,14,15%,Mobile Money,Ngozi Eze,59.5
+ORD00687,8/16/2025,C081,Gbenga Musa,Female,East,Enugu,Electronics,Smart Watch,5,150,10%,Transfer,Sola Ade,675
+ORD00896,9/2/2025,C109,Tola Lawal,Female,West,Abeokuta,Groceries,Cereal Box,5,5,0%,Card,Ngozi Eze,25
+ORD00029,9/3/2025,C093,Halima Musa,Male,North,Kano,Beauty,Body Lotion,5,12,0%,Transfer,Chidi Okafor,60
+ORD00888,9/10/2025,C028,Nneka Lawal,male,West,Ibadan,Clothing,T-Shirt,5,15,20%,Mobile Money,Sola Ade,60
+ORD00126,9/17/2025,C047,Chika Adeyemi,Male,North,Kaduna,Clothing,Sneakers,5,70,20%,Card,Sola Ade,280
+ORD00700,9/17/2025,C082,Bayo Bello,Female,East,Aba,Home & Kitchen,Bedsheet Set,5,48,0%,Transfer,Amina Bello,240
+ORD00155,9/18/2025,C091,Halima Okafor,Unknown,West,Abeokuta,Groceries,Cooking Oil 3L,5,14,15%,Transfer,Amina Bello,59.5
+ORD00964,9/21/2025,C109,Tola Lawal,Female,West,Abeokuta,Electronics,Smart Watch,5,150,15%,Cash,Ngozi Eze,637.5
+ORD00180,9/23/2025,C041,Queen Lawal,Female,South,Port Harcourt,Clothing,Sneakers,5,70,10%,Mobile Money,Ifeanyi Obi,315
+ORD00487,10/10/2025,C042,Rita Eze,Female,West,Abeokuta,Electronics,Smart Watch,5,150,20%,Card,Ngozi Eze,600
+ORD00167,10/19/2025,C114,Chika Eze,Unknown,South,Lagos,Beauty,Shampoo,5,9,5%,Mobile Money,Tunde Adeyemi,42.75
+ORD00696,10/19/2025,C094,Musa Adeyemi,male,South,Lagos,Home & Kitchen,Blender,5,55,20%,Cash,Chidi Okafor,220
+ORD00718,10/20/2025,C050,Halima Ibrahim,Female,South,Port Harcourt,Electronics,Smart Watch,5,150,5%,Cash,Amina Bello,712.5
+ORD00780,10/31/2025,C107,Kemi Obi,Female,South,Lagos,Groceries,Rice 5kg,5,12,5%,Mobile Money,Ifeanyi Obi,57
+ORD00087,11/5/2025,C029,Musa Lawal,Female,East,Enugu,Beauty,Face Cream,5,22,5%,Cash,Ngozi Eze,104.5
+ORD00497,11/6/2025,C106,Dayo Musa,Female,West,Abeokuta,Clothing,Jacket,5,95,0%,Mobile Money,Sola Ade,475
+ORD00148,11/7/2025,C014,Halima Musa,Male,South,Port Harcourt,Electronics,USB-C Charger,5,18,0%,Mobile Money,Chidi Okafor,90
+ORD00448,11/30/2025,C097,Musa Balogun,Female,North,Kano,Clothing,Hoodie,5,40,0%,Transfer,Chidi Okafor,200
+ORD00831,12/2/2025,C019,Musa Musa,Male,East,Aba,Clothing,Jeans,5,45,20%,Mobile Money,Tunde Adeyemi,180
+ORD00641,12/26/2025,C114,Unknown,Female,South,Lagos,Beauty,Perfume,5,65,0%,Cash,Amina Bello,325
+ORD00454,1/6/2024,C021,Musa Musa,Unknown,South,Lagos,Beauty,Shampoo,6,9,5%,Cash,Chidi Okafor,51.3
+ORD00301,1/9/2024,C088,Null,Female,East,Enugu,Groceries,Rice 5kg,6,12,20%,Mobile Money,Ifeanyi Obi,57.6
+ORD00325,1/9/2024,C012,Chika Nwosu,female,East,Aba,Beauty,Lipstick,6,14,0%,Transfer,Ifeanyi Obi,84
+ORD00140,1/17/2024,C050,Halima Ibrahim,Unknown,South,Lagos,Home & Kitchen,Cutlery Set,6,30,20%,Transfer,Chidi Okafor,144
+ORD00181,1/18/2024,C073,Ola Lawal,Male,North,Kano,Home & Kitchen,Bedsheet Set,6,48,0%,Transfer,Sola Ade,288
+ORD00271,1/24/2024,C039,Chika Nwosu,Male,South,Unknown,Electronics,Wireless Mouse,6,25,15%,Card,Ifeanyi Obi,127.5
+ORD00318,1/31/2024,C100,Seun Musa,Male,North,Kaduna,Home & Kitchen,Blender,6,55,20%,Transfer,Sola Ade,264
+ORD00061,2/17/2024,C022,Seun Balogun,Male,West,Ibadan,Home & Kitchen,Blender,6,55,20%,Transfer,Tunde Adeyemi,264
+ORD00386,2/21/2024,C032,Funke Ibrahim,Male,East,Enugu,Electronics,Headphones,6,85,15%,Transfer,Tunde Adeyemi,433.5
+ORD00895,2/22/2024,C038,Seun Bello,Male,West,Unknown,Beauty,Lipstick,6,14,0%,Mobile Money,Ngozi Eze,84
+ORD00119,2/23/2024,C100,Seun Musa,male,North,Kaduna,Home & Kitchen,Kettle,6,28,0%,Cash,Sola Ade,168
+ORD00281,2/24/2024,C041,Queen Lawal,Female,South,Port Harcourt,Groceries,Cereal Box,6,5,0%,Card,Chidi Okafor,30
+ORD00733,2/25/2024,C023,Unknown,Male,East,Enugu,Clothing,T-Shirt,6,15,0%,Card,Tunde Adeyemi,90
+ORD00247,3/18/2024,C013,Seun Eze,Male,North,Kaduna,Groceries,Cooking Oil 3L,6,14,10%,Transfer,Amina Bello,75.6
+ORD00323,3/20/2024,C118,Peter Obi,Male,South,Lagos,Home & Kitchen,Cutlery Set,6,30,0%,Card,Chidi Okafor,180
+ORD00836,3/26/2024,C063,Emeka Eze,Female,South,Port Harcourt,Electronics,Wireless Mouse,6,25,10%,Cash,Ngozi Eze,135
+ORD00940,3/27/2024,C108,Gbenga Obi,Female,South,Lagos,Beauty,Lipstick,6,14,5%,Mobile Money,Amina Bello,79.8
+ORD00364,4/5/2024,C021,Musa Musa,Male,South,Port Harcourt,Electronics,Smart Watch,6,150,10%,Cash,Ngozi Eze,810
+ORD00529,4/13/2024,C027,Bayo Bello,Male,South,Port Harcourt,Groceries,Cereal Box,6,5,0%,Card,Sola Ade,30
+ORD00580,4/18/2024,C096,Halima Eze,Male,South,Port Harcourt,Beauty,Lipstick,6,14,15%,Mobile Money,Amina Bello,71.4
+ORD00096,4/20/2024,C085,Rita Adeyemi,Male,North,Kaduna,Groceries,Cooking Oil 3L,6,14,20%,Cash,Tunde Adeyemi,67.2
+ORD00820,4/27/2024,C011,Ola Nwosu,Male,West,Ibadan,Electronics,USB-C Charger,6,18,0%,Transfer,Amina Bello,108
+ORD00746,5/15/2024,C094,Musa Adeyemi,Female,South,Lagos,Groceries,Cooking Oil 3L,6,14,0%,Cash,Amina Bello,84
+ORD00153,5/20/2024,C057,Chika Ibrahim,Male,North,Kaduna,Electronics,Smart Watch,6,150,5%,Transfer,Chidi Okafor,855
+ORD00358,5/24/2024,C073,Ola Lawal,Male,North,Kano,Electronics,Headphones,6,85,15%,Card,Tunde Adeyemi,433.5
+ORD00269,5/25/2024,C054,Unknown,Male,South,Port Harcourt,Electronics,Wireless Mouse,6,25,0%,Mobile Money,Chidi Okafor,150
+ORD00268,6/3/2024,C099,Ada Bello,Unknown,South,Port Harcourt,Beauty,Body Lotion,6,12,0%,Cash,Tunde Adeyemi,72
+ORD00565,6/7/2024,C075,Lola Bello,Male,East,Enugu,Groceries,Cereal Box,6,5,20%,Card,Chidi Okafor,24
+ORD00118,6/11/2024,C068,Musa Bello,Male,North,Kaduna,Beauty,Body Lotion,6,12,0%,Card,Ngozi Eze,72
+ORD00786,6/20/2024,C024,Emeka Eze,Unknown,West,Abeokuta,Electronics,Smart Watch,6,150,20%,Transfer,Tunde Adeyemi,720
+ORD00851,6/26/2024,C112,Ola Ibrahim,Male,West,Abeokuta,Clothing,Hoodie,6,40,20%,Card,Amina Bello,192
+ORD00400,7/6/2024,C095,Gbenga Ibrahim,Female,East,Enugu,Home & Kitchen,Kettle,6,28,15%,Card,Tunde Adeyemi,142.8
+ORD00613,7/7/2024,C072,Ola Balogun,Male,North,Kano,Beauty,Face Cream,6,22,20%,Cash,Tunde Adeyemi,105.6
+ORD00748,7/8/2024,C099,Ada Bello,Female,South,Port Harcourt,Clothing,Sneakers,6,70,15%,Cash,Unknown,357
+ORD00127,7/17/2024,C031,Kemi Bello,Female,West,Abeokuta,Home & Kitchen,Bedsheet Set,6,48,15%,Mobile Money,Tunde Adeyemi,244.8
+ORD00739,7/17/2024,C048,Queen Eze,Female,West,Ibadan,Clothing,Sneakers,6,70,0%,Transfer,Chidi Okafor,420
+ORD00736,7/22/2024,C075,Lola Bello,Male,East,Enugu,Home & Kitchen,Bedsheet Set,6,48,0%,Transfer,Chidi Okafor,288
+ORD00585,8/7/2024,C001,Dayo Adeyemi,Female,South,Port Harcourt,Home & Kitchen,Air Fryer,6,90,0%,Card,Amina Bello,540
+ORD00557,8/10/2024,C020,Bayo Eze,Male,East,Aba,Electronics,Headphones,6,85,5%,Mobile Money,Tunde Adeyemi,484.5
+ORD00327,8/26/2024,C001,Dayo Adeyemi,Female,South,Lagos,Groceries,Rice 5kg,6,12,15%,Transfer,Amina Bello,61.2
+ORD00572,9/1/2024,C080,Jide Lawal,Male,East,Unknown,Home & Kitchen,Kettle,6,28,15%,Mobile Money,Chidi Okafor,142.8
+ORD00970,9/1/2024,C032,Funke Ibrahim,female,East,Enugu,Electronics,Headphones,6,85,20%,Transfer,Unknown,408
+ORD00743,9/10/2024,C094,Musa Adeyemi,Female,South,Lagos,Groceries,Cooking Oil 3L,6,14,5%,Card,Sola Ade,79.8
+ORD00885,9/16/2024,C013,Seun Eze,Male,North,Kano,Groceries,Cereal Box,6,5,0%,Cash,Amina Bello,30
+ORD00921,9/22/2024,C015,Dayo Obi,Female,West,Ibadan,Electronics,USB-C Charger,6,18,0%,Cash,Ngozi Eze,108
+ORD00866,9/27/2024,C037,Jide Eze,Male,South,Lagos,Home & Kitchen,Kettle,6,28,5%,Transfer,Ifeanyi Obi,159.6
+ORD00203,9/30/2024,C050,Halima Ibrahim,Female,South,Lagos,Clothing,Sneakers,6,70,0%,Transfer,Ifeanyi Obi,420
+ORD00381,10/2/2024,C031,Kemi Bello,Female,West,Abeokuta,Electronics,Headphones,6,85,0%,Transfer,Tunde Adeyemi,510
+ORD00004,10/5/2024,C010,Unknown,Female,North,Kano,Home & Kitchen,Air Fryer,6,90,0%,Card,Chidi Okafor,540
+ORD00980,10/25/2024,C040,Peter Nwosu,Male,East,Enugu,Beauty,Shampoo,6,9,0%,Cash,Chidi Okafor,54
+ORD00444,11/2/2024,C053,Dayo Adeyemi,Female,East,Enugu,Beauty,Body Lotion,6,12,15%,Card,Chidi Okafor,61.2
+ORD00259,11/3/2024,C056,Funke Musa,Female,South,Lagos,Beauty,Perfume,6,65,10%,Mobile Money,Tunde Adeyemi,351
+ORD00890,11/6/2024,C052,Nneka Obi,Female,North,Kaduna,Beauty,Lipstick,6,14,15%,Transfer,Amina Bello,71.4
+ORD00026,11/9/2024,C029,Musa Lawal,Female,East,Aba,Groceries,Cooking Oil 3L,6,14,5%,Mobile Money,Ifeanyi Obi,79.8
+ORD00919,11/15/2024,C012,Chika Nwosu,Female,East,Enugu,Beauty,Body Lotion,6,12,20%,Cash,Amina Bello,57.6
+ORD00610,11/15/2024,C074,Rita Eze,Female,South,Lagos,Clothing,Sneakers,6,70,5%,Card,Ifeanyi Obi,399
+ORD00169,11/16/2024,C044,Halima Eze,Male,East,Aba,Beauty,Perfume,6,65,15%,Mobile Money,Chidi Okafor,331.5
+ORD00916,11/17/2024,C052,Nneka Obi,Female,North,Kaduna,Beauty,Shampoo,6,9,0%,Card,Ifeanyi Obi,54
+ORD00220,11/22/2024,C038,Seun Bello,male,West,Abeokuta,Clothing,Jacket,6,95,0%,Mobile Money,Ifeanyi Obi,570
+ORD00582,11/28/2024,C116,Halima Ibrahim,Male,West,Abeokuta,Home & Kitchen,Kettle,6,28,5%,Unknown,Sola Ade,159.6
+ORD00172,12/1/2024,C054,Dayo Eze,Male,South,Lagos,Clothing,Jeans,6,45,0%,Mobile Money,Sola Ade,270
+ORD00423,12/2/2024,C002,Halima Okafor,Male,North,Kaduna,Clothing,Jeans,6,45,5%,Cash,Tunde Adeyemi,256.5
+ORD00401,12/5/2024,C029,Musa Lawal,Female,East,Aba,Home & Kitchen,Bedsheet Set,6,48,0%,Mobile Money,Amina Bello,288
+ORD00275,1/9/2025,C014,Halima Musa,Male,South,Port Harcourt,Beauty,Perfume,6,65,0%,Cash,Tunde Adeyemi,390
+ORD00990,1/13/2025,C040,Peter Nwosu,Male,East,Enugu,Groceries,Cooking Oil 3L,6,14,15%,Mobile Money,Ifeanyi Obi,71.4
+ORD00011,1/23/2025,C024,Emeka Eze,Female,West,Abeokuta,Electronics,USB-C Charger,6,18,0%,Transfer,Tunde Adeyemi,108
+ORD00810,1/26/2025,C064,Bayo Lawal,Male,East,Unknown,Electronics,Bluetooth Speaker,6,60,0%,Unknown,Amina Bello,360
+ORD00306,1/28/2025,C018,Rita Eze,Male,West,Abeokuta,Electronics,Smart Watch,6,150,5%,Card,Chidi Okafor,855
+ORD00683,1/28/2025,C055,Rita Ibrahim,Male,West,Ibadan,Beauty,Lipstick,6,14,0%,Mobile Money,Sola Ade,84
+ORD00773,1/30/2025,C092,Ada Okafor,Female,West,Abeokuta,Groceries,Pasta Pack,6,3,0%,Transfer,Tunde Adeyemi,18
+ORD00442,1/31/2025,C105,Nneka Bello,Male,East,Aba,Clothing,T-Shirt,6,15,10%,Transfer,Sola Ade,81
+ORD00190,2/8/2025,C074,Rita Eze,Female,South,Lagos,Beauty,Lipstick,6,14,20%,Transfer,Amina Bello,67.2
+ORD00443,2/11/2025,C118,Peter Obi,Male,South,Port Harcourt,Clothing,Hoodie,6,40,0%,Card,Chidi Okafor,240
+ORD00581,2/15/2025,C022,Seun Balogun,Unknown,West,Ibadan,Clothing,Jacket,6,95,15%,Mobile Money,Tunde Adeyemi,484.5
+ORD00310,3/6/2025,C017,Unknown,Male,South,Lagos,Groceries,Cereal Box,6,5,10%,Mobile Money,Amina Bello,27
+ORD00981,3/8/2025,C065,Bayo Adeyemi,Female,South,Lagos,Beauty,Face Cream,6,22,0%,Card,Amina Bello,132
+ORD00979,3/22/2025,C017,Gbenga Musa,Unknown,South,Lagos,Home & Kitchen,Kettle,6,28,0%,Card,Ngozi Eze,168
+ORD00869,3/28/2025,C115,Gbenga Okafor,Male,North,Kaduna,Groceries,Rice 5kg,6,12,15%,Mobile Money,Ngozi Eze,61.2
+ORD00086,4/4/2025,C015,Dayo Obi,Female,West,Ibadan,Electronics,Headphones,6,85,10%,Mobile Money,Sola Ade,459
+ORD00922,4/9/2025,C039,Chika Nwosu,Male,South,Lagos,Beauty,Face Cream,6,22,0%,Transfer,Tunde Adeyemi,132
+ORD00435,4/10/2025,C047,Chika Adeyemi,Female,North,Kaduna,Electronics,Bluetooth Speaker,6,60,10%,Cash,Ifeanyi Obi,324
+ORD00161,4/22/2025,C083,Bayo Adeyemi,Female,South,Lagos,Electronics,Headphones,6,85,0%,Card,Ngozi Eze,510
+ORD00044,4/26/2025,C105,Nneka Bello,Female,East,Aba,Groceries,Rice 5kg,6,12,5%,Transfer,Ifeanyi Obi,68.4
+ORD00530,4/27/2025,C034,Queen Lawal,Male,South,Lagos,Clothing,Hoodie,6,40,0%,Card,Ngozi Eze,240
+ORD00189,5/6/2025,C091,Halima Okafor,Male,West,Abeokuta,Groceries,Pasta Pack,6,3,10%,Transfer,Amina Bello,16.2
+ORD00762,5/10/2025,C102,Nneka Lawal,Male,West,Ibadan,Home & Kitchen,Air Fryer,6,90,0%,Card,Tunde Adeyemi,540
+ORD00619,5/16/2025,C023,Musa Ibrahim,Male,East,Aba,Groceries,Cereal Box,6,5,20%,Card,Ngozi Eze,24
+ORD00823,5/23/2025,C089,Bayo Balogun,Male,South,Port Harcourt,Clothing,Hoodie,6,40,0%,Card,Ngozi Eze,240
+ORD00233,5/26/2025,C049,Gbenga Nwosu,Male,West,Abeokuta,Beauty,Perfume,6,65,0%,Mobile Money,Ngozi Eze,390
+ORD00999,6/8/2025,C075,Lola Bello,Male,East,Aba,Electronics,Headphones,6,85,5%,Mobile Money,Ngozi Eze,484.5
+ORD00976,6/13/2025,C084,Ife Okafor,Female,West,Unknown,Electronics,Headphones,6,85,10%,Cash,Amina Bello,459
+ORD00437,6/18/2025,C103,Seun Eze,Male,North,Kano,Home & Kitchen,Kettle,6,28,15%,Cash,Chidi Okafor,142.8
+ORD00787,7/1/2025,C088,Emeka Adeyemi,Female,East,Enugu,Home & Kitchen,Blender,6,55,20%,Cash,Chidi Okafor,264
+ORD00314,7/3/2025,C118,Peter Obi,Male,South,Lagos,Clothing,Jeans,6,45,5%,Transfer,Ifeanyi Obi,256.5
+ORD00187,7/13/2025,C059,Funke Obi,female,West,Abeokuta,Beauty,Shampoo,6,9,15%,Mobile Money,Chidi Okafor,45.9
+ORD00644,7/17/2025,C040,Peter Nwosu,Male,East,Enugu,Home & Kitchen,Kettle,6,28,20%,Cash,Ifeanyi Obi,134.4
+ORD00094,7/29/2025,C008,Emeka Eze,Female,North,Kano,Beauty,Body Lotion,6,12,15%,Mobile Money,Tunde Adeyemi,61.2
+ORD00346,8/2/2025,C101,Tola Obi,Female,East,Aba,Groceries,Pasta Pack,6,3,5%,Card,Unknown,17.1
+ORD00476,8/3/2025,C075,Lola Bello,Male,East,Aba,Clothing,Jacket,6,95,20%,Mobile Money,Chidi Okafor,456
+ORD00515,8/19/2025,C071,Ife Obi,Male,East,Unknown,Home & Kitchen,Kettle,6,28,0%,Card,Sola Ade,168
+ORD00253,9/4/2025,C071,Ife Obi,Male,East,Aba,Electronics,Smart Watch,6,150,20%,Cash,Tunde Adeyemi,720
+ORD00525,9/27/2025,C006,Ola Lawal,Female,North,Kaduna,Groceries,Pasta Pack,6,3,5%,Mobile Money,Chidi Okafor,17.1
+ORD00818,10/2/2025,C045,Ada Lawal,Male,South,Lagos,Beauty,Face Cream,6,22,5%,Mobile Money,Tunde Adeyemi,125.4
+ORD00276,10/16/2025,C086,Emeka Nwosu,Male,East,Aba,Groceries,Cereal Box,6,5,10%,Mobile Money,Sola Ade,27
+ORD00760,10/22/2025,C112,Ola Ibrahim,Unknown,West,Abeokuta,Clothing,Jacket,6,95,5%,Transfer,Ngozi Eze,541.5
+ORD00910,10/24/2025,C064,Bayo Lawal,Male,East,Enugu,Electronics,Bluetooth Speaker,6,60,0%,Cash,Chidi Okafor,360
+ORD00633,10/30/2025,C024,Emeka Eze,Female,West,Ibadan,Clothing,T-Shirt,6,15,0%,Cash,Ifeanyi Obi,90
+ORD00165,11/5/2025,C075,Lola Bello,Male,East,Enugu,Clothing,Jeans,6,45,20%,Cash,Amina Bello,216
+ORD00394,11/9/2025,C014,Halima Musa,Male,South,Port Harcourt,Electronics,Smart Watch,6,150,10%,Transfer,Ifeanyi Obi,810
+ORD00521,11/20/2025,C037,Jide Eze,Female,South,Lagos,Electronics,Headphones,6,85,0%,Mobile Money,Unknown,510
+ORD00422,11/24/2025,C110,Rita Adeyemi,Female,East,Enugu,Home & Kitchen,Cutlery Set,6,30,5%,Cash,Amina Bello,171
+ORD00699,11/25/2025,C119,Ada Bello,Female,South,Lagos,Groceries,Coffee 500g,6,11,10%,Cash,Sola Ade,59.4
+ORD00607,12/1/2025,C021,Unknown,male,South,Port Harcourt,Electronics,USB-C Charger,6,18,0%,Card,Sola Ade,108
+ORD00080,12/3/2025,C110,Rita Adeyemi,Female,East,Aba,Home & Kitchen,Blender,6,55,10%,Cash,Ngozi Eze,297
+ORD00079,12/7/2025,C053,Dayo Adeyemi,Male,East,Aba,Home & Kitchen,Blender,6,55,0%,Mobile Money,Chidi Okafor,330
+ORD00712,12/17/2025,C050,Halima Ibrahim,female,South,Lagos,Home & Kitchen,Air Fryer,6,90,5%,Mobile Money,Ngozi Eze,513
+ORD00650,12/23/2025,C077,Tola Nwosu,female,East,Enugu,Electronics,USB-C Charger,6,18,15%,Transfer,Unknown,91.8
+ORD00359,12/26/2025,C041,Queen Lawal,Female,South,Lagos,Clothing,T-Shirt,6,15,5%,Transfer,Unknown,85.5
+ORD00995,12/30/2025,C060,Gbenga Obi,Male,South,Port Harcourt,Clothing,Hoodie,6,40,10%,Mobile Money,Ngozi Eze,216
+ORD00504,1/8/2024,C067,Chika Lawal,Male,South,Lagos,Electronics,Smart Watch,7,150,15%,Transfer,Ngozi Eze,892.5
+ORD00131,1/28/2024,C105,Nneka Bello,Unknown,East,Aba,Groceries,Pasta Pack,7,3,0%,Transfer,Chidi Okafor,21
+ORD00575,2/2/2024,C063,Emeka Eze,Female,South,Port Harcourt,Clothing,T-Shirt,7,15,15%,Transfer,Amina Bello,89.25
+ORD00972,2/4/2024,C016,Lola Okafor,female,East,Enugu,Electronics,Wireless Mouse,7,25,0%,Card,Amina Bello,175
+ORD00322,2/6/2024,C050,Halima Ibrahim,Female,South,Port Harcourt,Clothing,Jeans,7,45,0%,Card,Ngozi Eze,315
+ORD00719,2/13/2024,C044,Halima Eze,Male,East,Enugu,Electronics,USB-C Charger,7,18,0%,Mobile Money,Ifeanyi Obi,126
+ORD00375,2/13/2024,C028,Nneka Lawal,Male,West,Abeokuta,Clothing,Jeans,7,45,0%,Card,Unknown,315
+ORD00816,2/27/2024,C110,Rita Adeyemi,Female,East,Aba,Clothing,Jacket,7,95,0%,Mobile Money,Sola Ade,665
+ORD00147,3/21/2024,C035,Lola Okafor,Male,East,Enugu,Electronics,Headphones,7,85,10%,Transfer,Tunde Adeyemi,535.5
+ORD00544,3/27/2024,C034,Unknown,Male,South,Lagos,Beauty,Perfume,7,65,0%,Card,Ifeanyi Obi,455
+ORD00609,3/30/2024,C044,Halima Eze,Male,East,Enugu,Groceries,Cooking Oil 3L,7,14,10%,Mobile Money,Chidi Okafor,88.2
+ORD00241,4/5/2024,C106,Dayo Musa,Female,West,Abeokuta,Electronics,Wireless Mouse,7,25,5%,Mobile Money,Amina Bello,166.25
+ORD00673,4/21/2024,C052,Nneka Obi,female,North,Kaduna,Electronics,Smart Watch,7,150,0%,Cash,Unknown,1050
+ORD00751,4/23/2024,C117,Nneka Lawal,Female,West,Abeokuta,Home & Kitchen,Blender,7,55,0%,Cash,Tunde Adeyemi,385
+ORD00424,4/26/2024,C105,Nneka Bello,Female,East,Aba,Home & Kitchen,Air Fryer,7,90,5%,Transfer,Ngozi Eze,598.5
+ORD00107,4/27/2024,C052,Nneka Obi,Female,North,Kaduna,Groceries,Pasta Pack,7,3,0%,Card,Sola Ade,21
+ORD00564,5/2/2024,C022,Seun Balogun,Male,West,Ibadan,Home & Kitchen,Kettle,7,28,20%,Card,Amina Bello,156.8
+ORD00105,5/12/2024,C096,Halima Eze,Male,South,Lagos,Groceries,Cooking Oil 3L,7,14,10%,Transfer,Amina Bello,88.2
+ORD00705,5/13/2024,C016,Lola Okafor,Unknown,East,Enugu,Electronics,Smart Watch,7,150,15%,Cash,Ifeanyi Obi,892.5
+ORD00210,5/15/2024,C058,Rita Adeyemi,Male,South,Lagos,Electronics,Headphones,7,85,5%,Card,Ifeanyi Obi,565.25
+ORD00380,5/27/2024,C023,Musa Ibrahim,Male,East,Aba,Home & Kitchen,Bedsheet Set,7,48,0%,Transfer,Ifeanyi Obi,336
+ORD00858,7/3/2024,C087,Seun Nwosu,Male,West,Ibadan,Clothing,Sneakers,7,70,20%,Cash,Tunde Adeyemi,392
+ORD00886,7/5/2024,C095,Gbenga Ibrahim,Female,East,Enugu,Groceries,Cooking Oil 3L,7,14,0%,Unknown,Ifeanyi Obi,98
+ORD00273,7/9/2024,C103,Seun Eze,Female,North,Kano,Groceries,Cooking Oil 3L,7,14,5%,Card,Ngozi Eze,93.1
+ORD00308,7/12/2024,C067,Chika Lawal,Male,South,Lagos,Beauty,Body Lotion,7,12,0%,Mobile Money,Ngozi Eze,84
+ORD00066,7/22/2024,C033,Queen Okafor,Male,East,Aba,Groceries,Pasta Pack,7,3,20%,Cash,Chidi Okafor,16.8
+ORD00737,7/23/2024,C013,Seun Eze,Male,North,Kano,Clothing,Sneakers,7,70,0%,Mobile Money,Sola Ade,490
+ORD00985,7/29/2024,C095,Gbenga Ibrahim,Female,East,Enugu,Home & Kitchen,Bedsheet Set,7,48,0%,Mobile Money,Amina Bello,336
+ORD00583,8/7/2024,C031,Kemi Bello,Female,West,Abeokuta,Beauty,Body Lotion,7,12,20%,Transfer,Ngozi Eze,67.2
+ORD00477,8/14/2024,C001,Dayo Adeyemi,female,South,Port Harcourt,Home & Kitchen,Air Fryer,7,90,0%,Card,Ifeanyi Obi,630
+ORD00803,8/19/2024,C077,Tola Nwosu,Male,East,Aba,Home & Kitchen,Bedsheet Set,7,48,0%,Card,Amina Bello,336
+ORD00073,8/19/2024,C060,Gbenga Obi,Male,South,Unknown,Electronics,Bluetooth Speaker,7,60,20%,Card,Ngozi Eze,336
+ORD00302,8/22/2024,C017,Gbenga Musa,Male,South,Lagos,Groceries,Rice 5kg,7,12,0%,Unknown,Tunde Adeyemi,84
+ORD00055,8/27/2024,C031,Kemi Bello,Female,West,Abeokuta,Beauty,Lipstick,7,14,0%,Mobile Money,Ifeanyi Obi,98
+ORD00062,9/7/2024,C048,Queen Eze,Unknown,West,Ibadan,Groceries,Cooking Oil 3L,7,14,10%,Card,Chidi Okafor,88.2
+ORD00379,9/27/2024,C113,Funke Bello,Unknown,East,Aba,Home & Kitchen,Bedsheet Set,7,48,15%,Mobile Money,Amina Bello,285.6
+ORD00880,10/1/2024,C058,Rita Adeyemi,Male,South,Port Harcourt,Groceries,Coffee 500g,7,11,0%,Transfer,Sola Ade,77
+ORD00226,10/1/2024,C093,Halima Musa,Male,North,Kano,Clothing,T-Shirt,7,15,15%,Cash,Chidi Okafor,89.25
+ORD00728,10/17/2024,C023,Musa Ibrahim,Male,East,Aba,Electronics,Smart Watch,7,150,15%,Card,Chidi Okafor,892.5
+ORD00901,10/27/2024,C110,Rita Adeyemi,Female,East,Aba,Groceries,Cooking Oil 3L,7,14,5%,Mobile Money,Chidi Okafor,93.1
+ORD00716,11/2/2024,C006,Ola Lawal,Female,North,Kaduna,Groceries,Cooking Oil 3L,7,14,0%,Mobile Money,Amina Bello,98
+ORD00827,11/3/2024,C106,Dayo Musa,Female,West,Abeokuta,Home & Kitchen,Kettle,7,28,15%,Transfer,Unknown,166.6
+ORD00973,11/4/2024,C118,Peter Obi,Male,South,Lagos,Groceries,Rice 5kg,7,12,0%,Card,Sola Ade,84
+ORD00943,11/10/2024,C099,Ada Bello,Female,South,Lagos,Electronics,Bluetooth Speaker,7,60,15%,Cash,Unknown,357
+ORD00520,11/19/2024,C049,Gbenga Nwosu,Male,West,Ibadan,Clothing,Jeans,7,45,0%,Transfer,Chidi Okafor,315
+ORD00059,12/2/2024,C089,Bayo Balogun,Male,South,Port Harcourt,Groceries,Rice 5kg,7,12,0%,Card,Sola Ade,84
+ORD00649,12/13/2024,C020,Bayo Eze,Male,East,Enugu,Home & Kitchen,Blender,7,55,15%,Mobile Money,Chidi Okafor,327.25
+ORD00102,12/19/2024,C028,Nneka Lawal,Male,West,Abeokuta,Beauty,Face Cream,7,22,0%,Mobile Money,Sola Ade,154
+ORD00429,12/20/2024,C085,Rita Adeyemi,Male,North,Kano,Clothing,Sneakers,7,70,0%,Cash,Ifeanyi Obi,490
+ORD00336,12/30/2024,C019,Musa Musa,Male,East,Enugu,Electronics,Bluetooth Speaker,7,60,10%,Transfer,Tunde Adeyemi,378
+ORD00665,1/7/2025,C111,Gbenga Obi,female,West,Abeokuta,Beauty,Shampoo,7,9,0%,Transfer,Ngozi Eze,63
+ORD00531,1/8/2025,C027,Bayo Bello,Male,South,Port Harcourt,Groceries,Pasta Pack,7,3,0%,Card,Sola Ade,21
+ORD00636,1/12/2025,C099,Ada Bello,Female,South,Lagos,Home & Kitchen,Cutlery Set,7,30,20%,Mobile Money,Sola Ade,168
+ORD00354,1/17/2025,C111,Gbenga Obi,female,West,Unknown,Home & Kitchen,Blender,7,55,10%,Transfer,Tunde Adeyemi,346.5
+ORD00498,1/22/2025,C076,Jide Okafor,Female,East,Unknown,Electronics,Bluetooth Speaker,7,60,0%,Cash,Chidi Okafor,420
+ORD00450,1/25/2025,C066,Bayo Nwosu,Male,South,Port Harcourt,Home & Kitchen,Blender,7,55,5%,Cash,Amina Bello,365.75
+ORD00373,1/31/2025,C030,Rita Adeyemi,Male,East,Aba,Beauty,Face Cream,7,22,10%,Card,Ngozi Eze,138.6
+ORD00854,2/14/2025,C090,Dayo Balogun,Female,South,Port Harcourt,Clothing,T-Shirt,7,15,10%,Card,Amina Bello,94.5
+ORD00160,2/24/2025,C051,Dayo Bello,Female,East,Enugu,Groceries,Cereal Box,7,5,20%,Card,Tunde Adeyemi,28
+ORD00312,3/1/2025,C065,Bayo Adeyemi,Female,South,Port Harcourt,Home & Kitchen,Kettle,7,28,15%,Unknown,Ifeanyi Obi,166.6
+ORD00539,3/7/2025,C019,Musa Musa,Unknown,East,Enugu,Clothing,Hoodie,7,40,20%,Transfer,Chidi Okafor,224
+ORD00965,3/18/2025,C083,Bayo Adeyemi,Female,South,Lagos,Electronics,USB-C Charger,7,18,0%,Mobile Money,Ngozi Eze,126
+ORD00678,3/18/2025,C111,Gbenga Obi,Female,West,Abeokuta,Electronics,Bluetooth Speaker,7,60,15%,Mobile Money,Ngozi Eze,357
+ORD00101,3/29/2025,C007,Funke Obi,Female,East,Aba,Electronics,USB-C Charger,7,18,5%,Unknown,Tunde Adeyemi,119.7
+ORD00899,4/4/2025,C064,Bayo Lawal,Male,East,Enugu,Beauty,Shampoo,7,9,0%,Transfer,Ifeanyi Obi,63
+ORD00252,4/4/2025,C012,Chika Nwosu,Female,East,Enugu,Clothing,Sneakers,7,70,0%,Cash,Tunde Adeyemi,490
+ORD00729,4/6/2025,C019,Musa Musa,Male,East,Enugu,Home & Kitchen,Kettle,7,28,0%,Cash,Sola Ade,196
+ORD00975,4/9/2025,C101,Unknown,Female,East,Aba,Beauty,Face Cream,7,22,5%,Cash,Tunde Adeyemi,146.3
+ORD00846,4/27/2025,C036,Peter Adeyemi,Male,East,Aba,Electronics,Headphones,7,85,20%,Mobile Money,Amina Bello,476
+ORD00893,4/30/2025,C099,Ada Bello,Female,South,Lagos,Groceries,Cooking Oil 3L,7,14,0%,Card,Chidi Okafor,98
+ORD00826,5/1/2025,C009,Chika Obi,Male,East,Aba,Beauty,Body Lotion,7,12,0%,Cash,Ifeanyi Obi,84
+ORD00446,5/6/2025,C015,Dayo Obi,Unknown,West,Abeokuta,Home & Kitchen,Kettle,7,28,15%,Mobile Money,Amina Bello,166.6
+ORD00969,5/6/2025,C081,Gbenga Musa,Female,East,Enugu,Electronics,Wireless Mouse,7,25,20%,Transfer,Tunde Adeyemi,140
+ORD00788,5/11/2025,C067,Chika Lawal,Male,South,Lagos,Home & Kitchen,Cutlery Set,7,30,0%,Cash,Chidi Okafor,210
+ORD00834,5/12/2025,C032,Funke Ibrahim,Male,East,Enugu,Home & Kitchen,Bedsheet Set,7,48,5%,Card,Chidi Okafor,319.2
+ORD00681,5/13/2025,C010,Lola Lawal,Female,North,Kano,Electronics,Bluetooth Speaker,7,60,0%,Card,Ifeanyi Obi,420
+ORD00814,5/18/2025,C072,Ola Balogun,Male,North,Kaduna,Home & Kitchen,Air Fryer,7,90,0%,Mobile Money,Ngozi Eze,630
+ORD00154,5/26/2025,C015,Dayo Obi,Female,West,Ibadan,Electronics,Bluetooth Speaker,7,60,10%,Transfer,Tunde Adeyemi,378
+ORD00946,6/4/2025,C076,Jide Okafor,Female,East,Aba,Clothing,Sneakers,7,70,0%,Cash,Unknown,490
+ORD00821,6/11/2025,C059,Funke Obi,Male,West,Unknown,Groceries,Cereal Box,7,5,0%,Mobile Money,Sola Ade,35
+ORD00621,6/15/2025,C059,Funke Obi,Female,West,Ibadan,Electronics,Bluetooth Speaker,7,60,15%,Unknown,Sola Ade,357
+ORD00128,6/24/2025,C100,Seun Musa,Male,North,Kano,Groceries,Cereal Box,7,5,0%,Card,Unknown,35
+ORD00237,6/28/2025,C063,Emeka Eze,Female,South,Lagos,Electronics,Wireless Mouse,7,25,0%,Transfer,Sola Ade,175
+ORD00216,6/28/2025,C060,Gbenga Obi,Male,South,Lagos,Beauty,Lipstick,7,14,20%,Card,Ngozi Eze,78.4
+ORD00841,7/12/2025,C048,Queen Eze,Female,West,Ibadan,Electronics,USB-C Charger,7,18,5%,Unknown,Chidi Okafor,119.7
+ORD00876,7/14/2025,C103,Seun Eze,Female,North,Kaduna,Electronics,Wireless Mouse,7,25,0%,Transfer,Chidi Okafor,175
+ORD00843,7/19/2025,C118,Peter Obi,Male,South,Port Harcourt,Clothing,Hoodie,7,40,0%,Cash,Sola Ade,280
+ORD00054,7/19/2025,C062,Ola Musa,Female,West,Abeokuta,Home & Kitchen,Cutlery Set,7,30,5%,Card,Ifeanyi Obi,199.5
+ORD00577,7/25/2025,C103,Seun Eze,Unknown,North,Kaduna,Electronics,USB-C Charger,7,18,20%,Cash,Sola Ade,100.8
+ORD00926,7/26/2025,C068,Musa Bello,Male,North,Kaduna,Groceries,Cereal Box,7,5,20%,Mobile Money,Ifeanyi Obi,28
+ORD00224,7/29/2025,C019,Musa Musa,Male,East,Enugu,Groceries,Rice 5kg,7,12,5%,Mobile Money,Chidi Okafor,79.8
+ORD00266,7/30/2025,C083,Bayo Adeyemi,Female,South,Port Harcourt,Beauty,Face Cream,7,22,20%,Mobile Money,Amina Bello,123.2
+ORD00822,8/7/2025,C003,Seun Obi,Male,North,Kano,Home & Kitchen,Bedsheet Set,7,48,0%,Mobile Money,Amina Bello,336
+ORD00587,8/7/2025,C033,Queen Okafor,Male,East,Enugu,Home & Kitchen,Blender,7,55,10%,Cash,Ifeanyi Obi,346.5
+ORD00341,8/10/2025,C060,Gbenga Obi,Male,South,Port Harcourt,Electronics,Bluetooth Speaker,7,60,20%,Mobile Money,Amina Bello,336
+ORD00264,8/19/2025,C058,Rita Adeyemi,Male,South,Port Harcourt,Beauty,Lipstick,7,14,10%,Cash,Tunde Adeyemi,88.2
+ORD00022,9/16/2025,C032,Funke Ibrahim,Male,East,Enugu,Groceries,Cereal Box,7,5,0%,Mobile Money,Tunde Adeyemi,35
+ORD00201,9/17/2025,C087,Seun Nwosu,Male,West,Abeokuta,Clothing,Jeans,7,45,20%,Transfer,Amina Bello,252
+ORD00642,9/22/2025,C060,Gbenga Obi,Male,South,Lagos,Electronics,Bluetooth Speaker,7,60,5%,Transfer,Tunde Adeyemi,399
+ORD00258,9/27/2025,C001,Dayo Adeyemi,Female,South,Port Harcourt,Groceries,Pasta Pack,7,3,20%,Cash,Tunde Adeyemi,16.8
+ORD00183,10/6/2025,C062,Ola Musa,Female,West,Ibadan,Clothing,Jacket,7,95,0%,Cash,Sola Ade,665
+ORD00465,10/7/2025,C053,Dayo Adeyemi,Female,East,Aba,Groceries,Coffee 500g,7,11,5%,Cash,Ngozi Eze,73.15
+ORD00370,10/19/2025,C115,Gbenga Okafor,Male,North,Kaduna,Home & Kitchen,Blender,7,55,0%,Mobile Money,Tunde Adeyemi,385
+ORD00222,10/20/2025,C064,Bayo Lawal,Male,East,Unknown,Electronics,USB-C Charger,7,18,20%,Mobile Money,Ngozi Eze,100.8
+ORD00122,10/23/2025,C086,Emeka Nwosu,Male,East,Aba,Beauty,Face Cream,7,22,10%,Cash,Tunde Adeyemi,138.6
+ORD00076,10/26/2025,C009,Chika Obi,Male,East,Enugu,Groceries,Pasta Pack,7,3,0%,Card,Amina Bello,21
+ORD00150,11/18/2025,C082,Bayo Bello,Female,East,Enugu,Electronics,Wireless Mouse,7,25,0%,Cash,Chidi Okafor,175
+ORD00754,11/27/2025,C046,Ada Bello,Male,South,Lagos,Home & Kitchen,Kettle,7,28,0%,Cash,Tunde Adeyemi,196
+ORD00462,12/2/2025,C009,Chika Obi,Male,East,Enugu,Clothing,Jeans,7,45,20%,Card,Sola Ade,252
+ORD00850,12/3/2025,C092,Ada Okafor,Female,West,Abeokuta,Clothing,Jacket,7,95,20%,Mobile Money,Ngozi Eze,532
+ORD00860,12/10/2025,C061,Musa Adeyemi,Female,East,Enugu,Clothing,Hoodie,7,40,15%,Mobile Money,Ifeanyi Obi,238
+ORD00670,12/11/2025,C009,Chika Obi,Male,East,Aba,Home & Kitchen,Air Fryer,7,90,20%,Transfer,Sola Ade,504
+ORD00682,12/13/2025,C104,Nneka Adeyemi,Male,East,Enugu,Groceries,Coffee 500g,7,11,10%,Mobile Money,Sola Ade,69.3
+ORD00501,12/15/2025,C054,Dayo Eze,Male,South,Port Harcourt,Home & Kitchen,Blender,7,55,0%,Mobile Money,Tunde Adeyemi,385
+ORD00238,12/15/2025,C037,Jide Eze,Male,South,Lagos,Electronics,Smart Watch,7,150,20%,Cash,Amina Bello,840
+ORD00288,12/28/2025,C104,Nneka Adeyemi,Unknown,East,Unknown,Beauty,Shampoo,7,9,0%,Card,Chidi Okafor,63
+ORD00924,12/29/2025,C059,Funke Obi,Unknown,West,Abeokuta,Electronics,Bluetooth Speaker,7,60,20%,Cash,Amina Bello,336
+ORD00184,1/20/2024,C090,Dayo Balogun,Female,South,Unknown,Electronics,Bluetooth Speaker,8,60,0%,Card,Ngozi Eze,480
+ORD00106,1/20/2024,C051,Dayo Bello,Female,East,Aba,Electronics,Headphones,8,85,0%,Mobile Money,Sola Ade,680
+ORD00711,1/20/2024,C094,Musa Adeyemi,Female,South,Lagos,Home & Kitchen,Bedsheet Set,8,48,0%,Cash,Ifeanyi Obi,384
+ORD00661,1/30/2024,C057,Chika Ibrahim,Male,North,Kano,Electronics,Bluetooth Speaker,8,60,15%,Cash,Ngozi Eze,408
+ORD00957,2/1/2024,C084,Ife Okafor,Female,West,Ibadan,Electronics,Smart Watch,8,150,15%,Transfer,Ngozi Eze,1020
+ORD00603,2/24/2024,C026,Emeka Nwosu,Unknown,North,Kano,Beauty,Shampoo,8,9,15%,Mobile Money,Ngozi Eze,61.2
+ORD00951,3/2/2024,C038,Seun Bello,Female,West,Abeokuta,Clothing,T-Shirt,8,15,0%,Mobile Money,Tunde Adeyemi,120
+ORD00947,3/8/2024,C060,Gbenga Obi,Male,South,Port Harcourt,Beauty,Lipstick,8,14,0%,Card,Amina Bello,112
+ORD00113,3/10/2024,C041,Queen Lawal,Female,South,Port Harcourt,Clothing,Sneakers,8,70,5%,Transfer,Sola Ade,532
+ORD00058,3/17/2024,C019,Musa Musa,Male,East,Aba,Groceries,Cooking Oil 3L,8,14,20%,Transfer,Sola Ade,89.6
+ORD00663,3/21/2024,C043,Lola Ibrahim,Female,North,Kano,Clothing,Jacket,8,95,10%,Cash,Ifeanyi Obi,684
+ORD00616,3/22/2024,C088,Emeka Adeyemi,Female,East,Aba,Electronics,USB-C Charger,8,18,0%,Transfer,Chidi Okafor,144
+ORD00593,3/25/2024,C019,Musa Musa,Male,East,Enugu,Clothing,Hoodie,8,40,10%,Unknown,Tunde Adeyemi,288
+ORD00242,3/25/2024,C082,Bayo Bello,Female,East,Aba,Electronics,Bluetooth Speaker,8,60,20%,Cash,Sola Ade,384
+ORD00287,3/30/2024,C058,Rita Adeyemi,Male,South,Lagos,Home & Kitchen,Cutlery Set,8,30,20%,Card,Chidi Okafor,192
+ORD00548,4/1/2024,C062,Ola Musa,female,West,Abeokuta,Beauty,Perfume,8,65,0%,Mobile Money,Tunde Adeyemi,520
+ORD00294,4/5/2024,C042,Rita Eze,Female,West,Abeokuta,Beauty,Face Cream,8,22,15%,Cash,Sola Ade,149.6
+ORD00722,4/9/2024,C081,Gbenga Musa,Female,East,Enugu,Electronics,USB-C Charger,8,18,10%,Cash,Amina Bello,129.6
+ORD00703,4/16/2024,C053,Dayo Adeyemi,Female,East,Enugu,Electronics,Smart Watch,8,150,0%,Transfer,Tunde Adeyemi,1200
+ORD00685,4/25/2024,C073,Ola Lawal,Male,North,Kano,Groceries,Pasta Pack,8,3,15%,Card,Ifeanyi Obi,20.4
+ORD00528,5/3/2024,C100,Seun Musa,Male,North,Kano,Clothing,Sneakers,8,70,0%,Cash,Ifeanyi Obi,560
+ORD00074,5/6/2024,C002,Halima Okafor,Male,North,Kaduna,Home & Kitchen,Kettle,8,28,0%,Mobile Money,Ifeanyi Obi,224
+ORD00556,5/8/2024,C014,Halima Musa,Male,South,Lagos,Home & Kitchen,Cutlery Set,8,30,15%,Card,Amina Bello,204
+ORD00993,5/9/2024,C032,Funke Ibrahim,Male,East,Enugu,Electronics,USB-C Charger,8,18,0%,Mobile Money,Ifeanyi Obi,144
+ORD00640,5/12/2024,C074,Rita Eze,Female,South,Port Harcourt,Beauty,Shampoo,8,9,10%,Mobile Money,Chidi Okafor,64.8
+ORD00482,5/17/2024,C029,Musa Lawal,Female,East,Enugu,Beauty,Shampoo,8,9,10%,Mobile Money,Tunde Adeyemi,64.8
+ORD00801,5/19/2024,C060,Gbenga Obi,Male,South,Port Harcourt,Electronics,Smart Watch,8,150,20%,Transfer,Sola Ade,960
+ORD00934,5/21/2024,C061,Musa Adeyemi,Female,East,Aba,Beauty,Perfume,8,65,20%,Mobile Money,Chidi Okafor,416
+ORD00202,5/23/2024,C052,Nneka Obi,Female,North,Kano,Electronics,Bluetooth Speaker,8,60,0%,Cash,Tunde Adeyemi,480
+ORD00234,5/23/2024,C022,Seun Balogun,Unknown,West,Ibadan,Home & Kitchen,Air Fryer,8,90,0%,Unknown,Amina Bello,720
+ORD00598,5/29/2024,C079,Dayo Nwosu,Male,East,Enugu,Groceries,Cereal Box,8,5,0%,Card,Ifeanyi Obi,40
+ORD00168,6/10/2024,C059,Unknown,Female,West,Abeokuta,Electronics,Wireless Mouse,8,25,5%,Card,Chidi Okafor,190
+ORD00406,6/11/2024,C098,Ife Balogun,Male,East,Enugu,Clothing,Jacket,8,95,20%,Card,Sola Ade,608
+ORD00156,6/25/2024,C018,Rita Eze,Male,West,Abeokuta,Electronics,Headphones,8,85,0%,Transfer,Ifeanyi Obi,680
+ORD00777,6/28/2024,C053,Dayo Adeyemi,Female,East,Enugu,Home & Kitchen,Bedsheet Set,8,48,15%,Unknown,Chidi Okafor,326.4
+ORD00388,6/30/2024,C063,Emeka Eze,Female,South,Port Harcourt,Beauty,Lipstick,8,14,10%,Transfer,Chidi Okafor,100.8
+ORD00625,7/2/2024,C042,Rita Eze,female,West,Ibadan,Groceries,Rice 5kg,8,12,10%,Mobile Money,Amina Bello,86.4
+ORD00932,7/6/2024,C114,Chika Eze,Female,South,Lagos,Home & Kitchen,Air Fryer,8,90,0%,Transfer,Amina Bello,720
+ORD00223,7/7/2024,C020,Bayo Eze,Unknown,East,Enugu,Home & Kitchen,Bedsheet Set,8,48,0%,Transfer,Ifeanyi Obi,384
+ORD00295,8/4/2024,C051,Dayo Bello,Female,East,Aba,Clothing,Sneakers,8,70,0%,Transfer,Tunde Adeyemi,560
+ORD00300,8/6/2024,C012,Chika Nwosu,Female,East,Enugu,Electronics,Wireless Mouse,8,25,0%,Card,Sola Ade,200
+ORD00742,8/9/2024,C053,Dayo Adeyemi,Female,East,Aba,Beauty,Lipstick,8,14,20%,Transfer,Amina Bello,89.6
+ORD00227,8/10/2024,C103,Seun Eze,Female,North,Kaduna,Beauty,Body Lotion,8,12,0%,Transfer,Amina Bello,96
+ORD00906,8/17/2024,C030,Rita Adeyemi,Male,East,Aba,Electronics,Smart Watch,8,150,0%,Transfer,Amina Bello,1200
+ORD00911,9/8/2024,C057,Chika Ibrahim,Male,North,Kaduna,Groceries,Rice 5kg,8,12,0%,Card,Amina Bello,96
+ORD00838,9/14/2024,C086,Emeka Nwosu,Male,East,Enugu,Beauty,Body Lotion,8,12,0%,Cash,Tunde Adeyemi,96
+ORD00072,9/20/2024,C065,Bayo Adeyemi,Female,South,Port Harcourt,Home & Kitchen,Air Fryer,8,90,20%,Transfer,Unknown,576
+ORD00782,9/21/2024,C062,Ola Musa,Female,West,Ibadan,Beauty,Lipstick,8,14,15%,Transfer,Sola Ade,95.2
+ORD00371,9/26/2024,C024,Emeka Eze,Female,West,Abeokuta,Groceries,Rice 5kg,8,12,5%,Card,Tunde Adeyemi,91.2
+ORD00421,9/27/2024,C030,Rita Adeyemi,Male,East,Unknown,Groceries,Pasta Pack,8,3,0%,Mobile Money,Amina Bello,24
+ORD00255,10/1/2024,C018,Rita Eze,Unknown,West,Ibadan,Home & Kitchen,Cutlery Set,8,30,0%,Card,Ngozi Eze,240
+ORD00410,10/24/2024,C106,Dayo Musa,Female,West,Abeokuta,Electronics,USB-C Charger,8,18,15%,Mobile Money,Ifeanyi Obi,122.4
+ORD00622,10/25/2024,C098,Ife Balogun,Female,East,Aba,Electronics,Bluetooth Speaker,8,60,5%,Transfer,Ngozi Eze,456
+ORD00260,10/25/2024,C023,Musa Ibrahim,Male,East,Enugu,Groceries,Pasta Pack,8,3,10%,Transfer,Ngozi Eze,21.6
+ORD00878,11/1/2024,C083,Bayo Adeyemi,Female,South,Port Harcourt,Clothing,T-Shirt,8,15,20%,Transfer,Ifeanyi Obi,96
+ORD00053,11/1/2024,C035,Lola Okafor,Male,East,Enugu,Electronics,USB-C Charger,8,18,20%,Mobile Money,Sola Ade,115.2
+ORD00697,11/4/2024,C060,Unknown,Male,South,Lagos,Groceries,Coffee 500g,8,11,15%,Mobile Money,Ifeanyi Obi,74.8
+ORD00614,11/6/2024,C113,Funke Bello,Female,East,Aba,Groceries,Coffee 500g,8,11,15%,Card,Chidi Okafor,74.8
+ORD00251,11/11/2024,C014,Halima Musa,Male,South,Port Harcourt,Electronics,Wireless Mouse,8,25,0%,Cash,Chidi Okafor,200
+ORD00629,11/12/2024,C007,Funke Obi,Female,East,Enugu,Groceries,Pasta Pack,8,3,0%,Card,Chidi Okafor,24
+ORD00664,11/13/2024,C060,Gbenga Obi,Male,South,Lagos,Electronics,Headphones,8,85,5%,Card,Chidi Okafor,646
+ORD00534,11/19/2024,C115,Gbenga Okafor,Male,North,Unknown,Beauty,Body Lotion,8,12,0%,Cash,Ngozi Eze,96
+ORD00475,11/21/2024,C080,Jide Lawal,Male,East,Aba,Electronics,Bluetooth Speaker,8,60,5%,Transfer,Unknown,456
+ORD00332,11/21/2024,C119,Ada Bello,Female,South,Lagos,Groceries,Pasta Pack,8,3,0%,Cash,Chidi Okafor,24
+ORD00802,12/1/2024,C093,Halima Musa,Male,North,Kaduna,Electronics,Wireless Mouse,8,25,0%,Transfer,Ngozi Eze,200
+ORD00656,12/7/2024,C109,Tola Lawal,Female,West,Ibadan,Beauty,Face Cream,8,22,0%,Transfer,Amina Bello,176
+ORD00647,12/9/2024,C081,Gbenga Musa,Female,East,Aba,Groceries,Cereal Box,8,5,20%,Cash,Unknown,32
+ORD00091,12/13/2024,C058,Rita Adeyemi,Male,South,Port Harcourt,Clothing,Sneakers,8,70,5%,Cash,Tunde Adeyemi,532
+ORD00123,12/15/2024,C040,Peter Nwosu,Male,East,Enugu,Clothing,Jeans,8,45,0%,Card,Chidi Okafor,360
+ORD00489,12/19/2024,C067,Chika Lawal,Male,South,Port Harcourt,Groceries,Pasta Pack,8,3,20%,Cash,Sola Ade,19.2
+ORD00449,1/2/2025,C097,Musa Balogun,Female,North,Kano,Beauty,Face Cream,8,22,0%,Mobile Money,Chidi Okafor,176
+ORD00571,1/10/2025,C105,Nneka Bello,Unknown,East,Aba,Home & Kitchen,Kettle,8,28,0%,Transfer,Amina Bello,224
+ORD00326,1/12/2025,C080,Jide Lawal,Unknown,East,Enugu,Clothing,Sneakers,8,70,20%,Card,Chidi Okafor,448
+ORD00651,1/15/2025,C012,Chika Nwosu,Female,East,Aba,Groceries,Cooking Oil 3L,8,14,20%,Card,Sola Ade,89.6
+ORD00813,1/20/2025,C050,Halima Ibrahim,Female,South,Lagos,Groceries,Pasta Pack,8,3,5%,Cash,Chidi Okafor,22.8
+ORD00229,1/24/2025,C071,Ife Obi,Male,East,Aba,Home & Kitchen,Cutlery Set,8,30,10%,Transfer,Tunde Adeyemi,216
+ORD00007,1/24/2025,C090,Dayo Balogun,female,South,Port Harcourt,Electronics,Smart Watch,8,150,0%,Transfer,Ngozi Eze,1200
+ORD00486,2/1/2025,C027,Bayo Bello,Male,South,Lagos,Beauty,Shampoo,8,9,5%,Cash,Ifeanyi Obi,68.4
+ORD00197,2/10/2025,C113,Funke Bello,Female,East,Aba,Clothing,T-Shirt,8,15,0%,Cash,Amina Bello,120
+ORD00144,2/11/2025,C120,Funke Nwosu,Female,North,Kano,Home & Kitchen,Kettle,8,28,0%,Card,Tunde Adeyemi,224
+ORD00337,2/18/2025,C105,Nneka Bello,Female,East,Enugu,Clothing,T-Shirt,8,15,10%,Cash,Ngozi Eze,108
+ORD00913,2/23/2025,C103,Seun Eze,Female,North,Kaduna,Groceries,Coffee 500g,8,11,20%,Card,Ngozi Eze,70.4
+ORD00045,2/25/2025,C014,Halima Musa,Male,South,Port Harcourt,Clothing,Hoodie,8,40,0%,Cash,Ngozi Eze,320
+ORD00361,2/27/2025,C057,Chika Ibrahim,Male,North,Kaduna,Groceries,Cooking Oil 3L,8,14,5%,Mobile Money,Amina Bello,106.4
+ORD00506,2/27/2025,C036,Peter Adeyemi,Male,East,Aba,Groceries,Cooking Oil 3L,8,14,0%,Card,Tunde Adeyemi,112
+ORD00956,2/27/2025,C116,Halima Ibrahim,Male,West,Abeokuta,Electronics,Bluetooth Speaker,8,60,20%,Cash,Ifeanyi Obi,384
+ORD00019,3/6/2025,C065,N/A,Female,South,Port Harcourt,Home & Kitchen,Blender,8,55,0%,Transfer,Ifeanyi Obi,440
+ORD00950,3/9/2025,C022,Seun Balogun,Male,West,Unknown,Clothing,Jacket,8,95,0%,Mobile Money,Sola Ade,760
+ORD00407,3/15/2025,C056,Funke Musa,Female,South,Lagos,Groceries,Coffee 500g,8,11,5%,Cash,Sola Ade,83.6
+ORD00441,3/19/2025,C068,Musa Bello,Male,North,Kano,Electronics,Smart Watch,8,150,10%,Card,Ifeanyi Obi,1080
+ORD00355,3/23/2025,C042,Rita Eze,Female,West,Abeokuta,Clothing,Jeans,8,45,15%,Card,Unknown,306
+ORD00761,3/31/2025,C076,Jide Okafor,Female,East,Enugu,Beauty,Body Lotion,8,12,0%,Transfer,Chidi Okafor,96
+ORD00600,4/5/2025,C044,Halima Eze,Male,East,Unknown,Electronics,USB-C Charger,8,18,0%,Card,Ifeanyi Obi,144
+ORD00440,4/6/2025,C006,Ola Lawal,Female,North,Kano,Beauty,Face Cream,8,22,15%,Mobile Money,Amina Bello,149.6
+ORD00745,4/8/2025,C051,Dayo Bello,Female,East,Enugu,Groceries,Rice 5kg,8,12,0%,Cash,Ifeanyi Obi,96
+ORD00688,4/9/2025,C100,N/A,Male,North,Kaduna,Electronics,Headphones,8,85,10%,Mobile Money,Tunde Adeyemi,612
+ORD00887,4/10/2025,C039,Chika Nwosu,Male,South,Port Harcourt,Home & Kitchen,Kettle,8,28,10%,Transfer,Chidi Okafor,201.6
+ORD00432,4/15/2025,C105,Nneka Bello,Female,East,Aba,Clothing,T-Shirt,8,15,20%,Cash,Ngozi Eze,96
+ORD00430,4/25/2025,C120,Funke Nwosu,Unknown,North,Kano,Clothing,Jacket,8,95,20%,Cash,Ngozi Eze,608
+ORD00179,4/30/2025,C005,Rita Eze,Female,South,Lagos,Clothing,Hoodie,8,40,0%,Card,Sola Ade,320
+ORD00426,5/9/2025,C014,Halima Musa,Male,South,Port Harcourt,Groceries,Cereal Box,8,5,0%,Transfer,Sola Ade,40
+ORD00962,5/27/2025,C112,Ola Ibrahim,Male,West,Unknown,Home & Kitchen,Kettle,8,28,0%,Card,Amina Bello,224
+ORD00185,5/28/2025,C089,Bayo Balogun,Male,South,Lagos,Clothing,Sneakers,8,70,20%,Card,Sola Ade,448
+ORD00236,6/1/2025,C020,Bayo Eze,Male,East,Enugu,Electronics,Bluetooth Speaker,8,60,0%,Card,Ifeanyi Obi,480
+ORD00282,6/1/2025,C105,Nneka Bello,Female,East,Aba,Groceries,Cereal Box,8,5,5%,Mobile Money,Ifeanyi Obi,38
+ORD00828,6/11/2025,C052,Nneka Obi,Female,North,Kano,Home & Kitchen,Kettle,8,28,15%,Cash,Ifeanyi Obi,190.4
+ORD00043,6/15/2025,C006,Ola Lawal,Female,North,Kano,Clothing,Sneakers,8,70,0%,Mobile Money,Ifeanyi Obi,560
+ORD00003,6/17/2025,C097,Musa Balogun,Female,North,Kano,Clothing,Hoodie,8,40,15%,Transfer,Ngozi Eze,272
+ORD00458,6/27/2025,C038,Seun Bello,Male,West,Ibadan,Clothing,Jacket,8,95,10%,Cash,Ifeanyi Obi,684
+ORD00481,7/6/2025,C071,Ife Obi,Male,East,Enugu,Home & Kitchen,Kettle,8,28,15%,Transfer,Ngozi Eze,190.4
+ORD00569,7/9/2025,C057,Chika Ibrahim,Male,North,Kano,Beauty,Shampoo,8,9,0%,Transfer,Tunde Adeyemi,72
+ORD00917,7/11/2025,C052,Nneka Obi,Female,North,Kaduna,Groceries,Cooking Oil 3L,8,14,15%,Mobile Money,Chidi Okafor,95.2
+ORD00002,7/15/2025,C079,Dayo Nwosu,Unknown,East,Aba,Beauty,Lipstick,8,14,0%,Card,Tunde Adeyemi,112
+ORD00778,7/21/2025,C107,Kemi Obi,Female,South,Port Harcourt,Groceries,Pasta Pack,8,3,0%,Transfer,Ngozi Eze,24
+ORD00296,8/2/2025,C071,Ife Obi,Male,East,Aba,Beauty,Perfume,8,65,20%,Cash,Amina Bello,416
+ORD00367,8/8/2025,C013,Seun Eze,Male,North,Kano,Electronics,Headphones,8,85,0%,Card,Amina Bello,680
+ORD00829,8/13/2025,C091,Halima Okafor,Male,West,Abeokuta,Beauty,Perfume,8,65,0%,Card,Ifeanyi Obi,520
+ORD00541,8/24/2025,C114,Chika Eze,Female,South,Lagos,Groceries,Pasta Pack,8,3,5%,Card,Amina Bello,22.8
+ORD00547,9/3/2025,C070,Ife Eze,Unknown,South,Port Harcourt,Clothing,Jacket,8,95,15%,Transfer,Tunde Adeyemi,646
+ORD00971,9/6/2025,C102,Nneka Lawal,Male,West,Ibadan,Clothing,T-Shirt,8,15,20%,Mobile Money,Sola Ade,96
+ORD00675,9/22/2025,C069,Tola Bello,Female,East,Enugu,Home & Kitchen,Bedsheet Set,8,48,0%,Transfer,Tunde Adeyemi,384
+ORD00305,9/22/2025,C096,Halima Eze,Male,South,Lagos,Clothing,Sneakers,8,70,20%,Cash,Amina Bello,448
+ORD00451,9/27/2025,C096,Halima Eze,Male,South,Lagos,Home & Kitchen,Air Fryer,8,90,20%,Transfer,Sola Ade,576
+ORD00112,10/5/2025,C020,Bayo Eze,Unknown,East,Aba,Electronics,Bluetooth Speaker,8,60,5%,Transfer,Ifeanyi Obi,456
+ORD00554,10/14/2025,C018,Rita Eze,Male,West,Abeokuta,Home & Kitchen,Blender,8,55,10%,Transfer,Ifeanyi Obi,396
+ORD00709,10/22/2025,C079,Dayo Nwosu,Male,East,Enugu,Groceries,Cooking Oil 3L,8,14,0%,Transfer,Chidi Okafor,112
+ORD00025,10/23/2025,C098,Ife Balogun,Female,East,Enugu,Clothing,Sneakers,8,70,5%,Cash,Tunde Adeyemi,532
+ORD00753,10/26/2025,C031,Kemi Bello,Female,West,Ibadan,Beauty,Face Cream,8,22,15%,Card,Tunde Adeyemi,149.6
+ORD00867,11/4/2025,C063,Emeka Eze,Female,South,Lagos,Clothing,Jacket,8,95,0%,Card,Amina Bello,760
+ORD00695,11/7/2025,C099,Ada Bello,Female,South,Lagos,Groceries,Cooking Oil 3L,8,14,15%,Card,Sola Ade,95.2
+ORD00368,11/8/2025,C055,Rita Ibrahim,Male,West,Ibadan,Electronics,USB-C Charger,8,18,0%,Card,Chidi Okafor,144
+ORD00186,11/9/2025,C027,Bayo Bello,Male,South,Port Harcourt,Beauty,Shampoo,8,9,10%,Transfer,Chidi Okafor,64.8
+ORD00815,11/22/2025,C098,Ife Balogun,Female,East,Aba,Electronics,Smart Watch,8,150,15%,Mobile Money,Sola Ade,1020
+ORD00492,11/22/2025,C093,Halima Musa,Male,North,Kano,Electronics,Headphones,8,85,5%,Card,Ifeanyi Obi,646
+ORD00897,11/25/2025,C066,Bayo Nwosu,Male,South,Lagos,Beauty,Body Lotion,8,12,0%,Mobile Money,Ngozi Eze,96
+ORD00518,12/11/2025,C105,Nneka Bello,Female,East,Aba,Beauty,Shampoo,8,9,5%,Card,Tunde Adeyemi,68.4
+ORD00982,12/12/2025,C044,Halima Eze,Male,East,Unknown,Clothing,Sneakers,8,70,10%,Transfer,Sola Ade,504
+ORD00027,12/20/2025,C071,Ife Obi,Male,East,Aba,Home & Kitchen,Cutlery Set,8,30,0%,Transfer,Chidi Okafor,240
