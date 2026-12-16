@@ -1,1 +1,2 @@
-
+## SQL File
+This folder holds the SQL work for the Retail Sales Analysis project. The cleaned data from the 02_cleaned_data folder was imported into MySQL Workbench (database retail_sales, table sales, 973 rows), converted into usable formats and checked for accuracy. SQL queries were then used to find total sales, sales by region, top products and monthly sales. The queries are saved in retail_sales_analysis.sql. It is a practice dataset and does not represent a real business.
